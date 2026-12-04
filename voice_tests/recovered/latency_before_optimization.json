@@ -1,0 +1,11 @@
+{
+  "source": "Measured by voice_tests.compare_recovered_voice before persistent inference worker and CPU tuning; retained from the original tool output",
+  "phrase": "Systems online.",
+  "voice": "am_michael",
+  "speed": 0.75,
+  "model_already_loaded": true,
+  "live_network": false,
+  "text_to_first_pcm_ms": 18375.211899983697,
+  "max_event_loop_lag_ms": 3.0152000056114048,
+  "notes": "One observation, not a controlled multi-run benchmark. Compare current measurement in comparison.json and the one/two/four-thread profile in cpu_latency_profile.json. Network and physical speaker latency excluded."
+}

@@ -1,0 +1,2201 @@
+{
+  "phase": "replay_before",
+  "actual_live_connection": false,
+  "real_kokoro_inference": true,
+  "pcm_cache_disabled": true,
+  "physical_speaker_write": true,
+  "physical_acoustic_onset_measured": false,
+  "model": "models/gemini-3.1-flash-live-preview",
+  "prompt": "Say exactly these two sentences, without a preamble: The system is operating normally. I will take care of that immediately.",
+  "voice": "am_michael",
+  "speed": 0.9,
+  "phrases": [
+    "The system is operating normally.",
+    "I will take care of that immediately."
+  ],
+  "responses": [
+    {
+      "id": "1e902e90327c",
+      "events": [
+        {
+          "stage": "gemini_response_start",
+          "elapsed_ms": 0.03170000854879618,
+          "observed_from": "native_audio"
+        },
+        {
+          "stage": "first_transcript_received",
+          "elapsed_ms": 0.043400010326877236
+        },
+        {
+          "stage": "transcript_received",
+          "elapsed_ms": 0.043400010326877236,
+          "characters": 10,
+          "update": 1
+        },
+        {
+          "stage": "transcript_received",
+          "elapsed_ms": 232.136000005994,
+          "characters": 3,
+          "update": 2
+        },
+        {
+          "stage": "transcript_received",
+          "elapsed_ms": 711.4144999941345,
+          "characters": 10,
+          "update": 3
+        },
+        {
+          "stage": "transcript_received",
+          "elapsed_ms": 757.0436999958474,
+          "characters": 10,
+          "update": 4
+        },
+        {
+          "stage": "phrase_last_transcript",
+          "elapsed_ms": 757.0436999958474,
+          "segment": 0,
+          "update": 4
+        },
+        {
+          "stage": "phrase_ready",
+          "elapsed_ms": 773.7598000094295,
+          "segment": 0,
+          "characters": 33,
+          "words": 5
+        },
+        {
+          "stage": "tts_job_start",
+          "elapsed_ms": 773.9754999929573,
+          "segment": 0
+        },
+        {
+          "stage": "tts_worker_submit",
+          "elapsed_ms": 774.0529000002425,
+          "segment": 0
+        },
+        {
+          "stage": "tts_worker_start",
+          "elapsed_ms": 774.3059000058565,
+          "segment": 0
+        },
+        {
+          "stage": "model_lock_wait_start",
+          "elapsed_ms": 779.5331999950577,
+          "segment": 0
+        },
+        {
+          "stage": "model_lock_acquired",
+          "elapsed_ms": 779.5505000103731,
+          "segment": 0
+        },
+        {
+          "stage": "kokoro_synthesis_start",
+          "elapsed_ms": 779.7270999872126,
+          "segment": 0
+        },
+        {
+          "stage": "transcript_received",
+          "elapsed_ms": 819.9909999966621,
+          "characters": 7,
+          "update": 5
+        },
+        {
+          "stage": "transcript_received",
+          "elapsed_ms": 881.9466000131797,
+          "characters": 5,
+          "update": 6
+        },
+        {
+          "stage": "transcript_received",
+          "elapsed_ms": 897.9217000014614,
+          "characters": 5,
+          "update": 7
+        },
+        {
+          "stage": "transcript_received",
+          "elapsed_ms": 961.704399989685,
+          "characters": 8,
+          "update": 8
+        },
+        {
+          "stage": "transcript_received",
+          "elapsed_ms": 1116.841699986253,
+          "characters": 13,
+          "update": 9
+        },
+        {
+          "stage": "phrase_last_transcript",
+          "elapsed_ms": 1116.841699986253,
+          "segment": 1,
+          "update": 9
+        },
+        {
+          "stage": "phrase_ready",
+          "elapsed_ms": 1147.8165999869816,
+          "segment": 1,
+          "characters": 37,
+          "words": 7
+        },
+        {
+          "stage": "kokoro_synthesis_end",
+          "elapsed_ms": 3433.0898000043817,
+          "segment": 0,
+          "has_audio": true
+        },
+        {
+          "stage": "kokoro_segment_ready",
+          "elapsed_ms": 3433.0940000072587,
+          "segment": 0
+        },
+        {
+          "stage": "dsp_start",
+          "elapsed_ms": 3433.1521000131033,
+          "segment": 0
+        },
+        {
+          "stage": "dsp_end",
+          "elapsed_ms": 3737.4117000144906,
+          "segment": 0
+        },
+        {
+          "stage": "boundary_padding_trimmed",
+          "elapsed_ms": 3747.3058000032324,
+          "segment": 0,
+          "trimmed_leading_samples": 9360,
+          "trimmed_trailing_samples": 11400
+        },
+        {
+          "stage": "kokoro_synthesis_start",
+          "elapsed_ms": 3747.3117999907117,
+          "segment": 0
+        },
+        {
+          "stage": "kokoro_synthesis_end",
+          "elapsed_ms": 3747.3573999886867,
+          "segment": 0,
+          "has_audio": false
+        },
+        {
+          "stage": "pcm_enqueue",
+          "elapsed_ms": 3747.410400013905,
+          "segment": 0
+        },
+        {
+          "stage": "pcm_delivered",
+          "elapsed_ms": 3747.7627999905962,
+          "segment": 0
+        },
+        {
+          "stage": "playback_queue_submit",
+          "elapsed_ms": 3747.8640000044834,
+          "segment": 0,
+          "frames": 1200
+        },
+        {
+          "stage": "playback_queue_submit",
+          "elapsed_ms": 3747.887500008801,
+          "segment": 0,
+          "frames": 1200
+        },
+        {
+          "stage": "speaker_write_start",
+          "elapsed_ms": 3747.929800010752,
+          "segment": 0,
+          "frames": 1200,
+          "estimated_underflow_ms": 0,
+          "scheduled_avatar_time": null,
+          "physical_audibility_measured": false
+        },
+        {
+          "stage": "playback_queue_submit",
+          "elapsed_ms": 3748.862400010694,
+          "segment": 0,
+          "frames": 1200
+        },
+        {
+          "stage": "playback_queue_submit",
+          "elapsed_ms": 3748.8719999964815,
+          "segment": 0,
+          "frames": 1200
+        },
+        {
+          "stage": "playback_queue_submit",
+          "elapsed_ms": 3748.8778000115417,
+          "segment": 0,
+          "frames": 1200
+        },
+        {
+          "stage": "playback_queue_submit",
+          "elapsed_ms": 3748.883399995975,
+          "segment": 0,
+          "frames": 1200
+        },
+        {
+          "stage": "speaker_write_returned",
+          "elapsed_ms": 3749.0562000020873,
+          "segment": 0,
+          "physical_audibility_measured": false
+        },
+        {
+          "stage": "speaker_write_start",
+          "elapsed_ms": 3749.066899996251,
+          "segment": 0,
+          "frames": 1200,
+          "estimated_underflow_ms": 0,
+          "scheduled_avatar_time": null,
+          "physical_audibility_measured": false
+        },
+        {
+          "stage": "playback_queue_submit",
+          "elapsed_ms": 3749.2779000021983,
+          "segment": 0,
+          "frames": 1200
+        },
+        {
+          "stage": "playback_queue_submit",
+          "elapsed_ms": 3749.2863000079524,
+          "segment": 0,
+          "frames": 1200
+        },
+        {
+          "stage": "playback_queue_submit",
+          "elapsed_ms": 3749.2922999954317,
+          "segment": 0,
+          "frames": 1200
+        },
+        {
+          "stage": "playback_queue_submit",
+          "elapsed_ms": 3749.4378999981564,
+          "segment": 0,
+          "frames": 1200
+        },
+        {
+          "stage": "playback_queue_submit",
+          "elapsed_ms": 3749.7422999877017,
+          "segment": 0,
+          "frames": 1200
+        },
+        {
+          "stage": "playback_queue_submit",
+          "elapsed_ms": 3749.93339998764,
+          "segment": 0,
+          "frames": 1200
+        },
+        {
+          "stage": "playback_queue_submit",
+          "elapsed_ms": 3749.9421999964397,
+          "segment": 0,
+          "frames": 1200
+        },
+        {
+          "stage": "playback_queue_submit",
+          "elapsed_ms": 3749.9477000092156,
+          "segment": 0,
+          "frames": 1200
+        },
+        {
+          "stage": "playback_queue_submit",
+          "elapsed_ms": 3750.1621000119485,
+          "segment": 0,
+          "frames": 1200
+        },
+        {
+          "stage": "speaker_write_returned",
+          "elapsed_ms": 3750.228499993682,
+          "segment": 0,
+          "physical_audibility_measured": false
+        },
+        {
+          "stage": "speaker_write_start",
+          "elapsed_ms": 3750.2363999956287,
+          "segment": 0,
+          "frames": 1200,
+          "estimated_underflow_ms": 0,
+          "scheduled_avatar_time": null,
+          "physical_audibility_measured": false
+        },
+        {
+          "stage": "playback_queue_submit",
+          "elapsed_ms": 3750.483899988467,
+          "segment": 0,
+          "frames": 1200
+        },
+        {
+          "stage": "playback_queue_submit",
+          "elapsed_ms": 3750.7863999926485,
+          "segment": 0,
+          "frames": 1200
+        },
+        {
+          "stage": "playback_queue_submit",
+          "elapsed_ms": 3750.7961000083014,
+          "segment": 0,
+          "frames": 1200
+        },
+        {
+          "stage": "playback_queue_submit",
+          "elapsed_ms": 3750.803500006441,
+          "segment": 0,
+          "frames": 1200
+        },
+        {
+          "stage": "playback_queue_submit",
+          "elapsed_ms": 3750.8099999977276,
+          "segment": 0,
+          "frames": 1200
+        },
+        {
+          "stage": "playback_queue_submit",
+          "elapsed_ms": 3750.9482000023127,
+          "segment": 0,
+          "frames": 1200
+        },
+        {
+          "stage": "speaker_write_returned",
+          "elapsed_ms": 3751.274400012335,
+          "segment": 0,
+          "physical_audibility_measured": false
+        },
+        {
+          "stage": "speaker_write_start",
+          "elapsed_ms": 3751.281000004383,
+          "segment": 0,
+          "frames": 1200,
+          "estimated_underflow_ms": 0,
+          "scheduled_avatar_time": null,
+          "physical_audibility_measured": false
+        },
+        {
+          "stage": "playback_queue_submit",
+          "elapsed_ms": 3751.415500009898,
+          "segment": 0,
+          "frames": 1200
+        },
+        {
+          "stage": "playback_queue_submit",
+          "elapsed_ms": 3751.4245999918785,
+          "segment": 0,
+          "frames": 1200
+        },
+        {
+          "stage": "playback_queue_submit",
+          "elapsed_ms": 3751.4315999869723,
+          "segment": 0,
+          "frames": 1200
+        },
+        {
+          "stage": "playback_queue_submit",
+          "elapsed_ms": 3751.6383999900427,
+          "segment": 0,
+          "frames": 1200
+        },
+        {
+          "stage": "playback_queue_submit",
+          "elapsed_ms": 3751.783299987437,
+          "segment": 0,
+          "frames": 1200
+        },
+        {
+          "stage": "playback_queue_submit",
+          "elapsed_ms": 3751.79300000309,
+          "segment": 0,
+          "frames": 1200
+        },
+        {
+          "stage": "playback_queue_submit",
+          "elapsed_ms": 3751.924999989569,
+          "segment": 0,
+          "frames": 1200
+        },
+        {
+          "stage": "playback_queue_submit",
+          "elapsed_ms": 3752.2590000007767,
+          "segment": 0,
+          "frames": 1200
+        },
+        {
+          "stage": "playback_queue_submit",
+          "elapsed_ms": 3752.4022000143304,
+          "segment": 0,
+          "frames": 1200
+        },
+        {
+          "stage": "playback_queue_submit",
+          "elapsed_ms": 3752.4095000117086,
+          "segment": 0,
+          "frames": 1200
+        },
+        {
+          "stage": "speaker_write_returned",
+          "elapsed_ms": 3752.425200014841,
+          "segment": 0,
+          "physical_audibility_measured": false
+        },
+        {
+          "stage": "speaker_write_start",
+          "elapsed_ms": 3752.4311000015587,
+          "segment": 0,
+          "frames": 1200,
+          "estimated_underflow_ms": 0,
+          "scheduled_avatar_time": null,
+          "physical_audibility_measured": false
+        },
+        {
+          "stage": "playback_queue_submit",
+          "elapsed_ms": 3752.5778000126593,
+          "segment": 0,
+          "frames": 1200
+        },
+        {
+          "stage": "playback_queue_submit",
+          "elapsed_ms": 3752.7233000146225,
+          "segment": 0,
+          "frames": 1200
+        },
+        {
+          "stage": "playback_queue_submit",
+          "elapsed_ms": 3752.9160999984015,
+          "segment": 0,
+          "frames": 1200
+        },
+        {
+          "stage": "playback_queue_submit",
+          "elapsed_ms": 3753.055300010601,
+          "segment": 0,
+          "frames": 1200
+        },
+        {
+          "stage": "playback_queue_submit",
+          "elapsed_ms": 3753.062300005695,
+          "segment": 0,
+          "frames": 1200
+        },
+        {
+          "stage": "speaker_write_returned",
+          "elapsed_ms": 3753.0777000065427,
+          "segment": 0,
+          "physical_audibility_measured": false
+        },
+        {
+          "stage": "speaker_write_start",
+          "elapsed_ms": 3753.0830999894533,
+          "segment": 0,
+          "frames": 1200,
+          "estimated_underflow_ms": 0,
+          "scheduled_avatar_time": null,
+          "physical_audibility_measured": false
+        },
+        {
+          "stage": "playback_queue_submit",
+          "elapsed_ms": 3753.2291999959853,
+          "segment": 0,
+          "frames": 1200
+        },
+        {
+          "stage": "playback_queue_submit",
+          "elapsed_ms": 3753.395800013095,
+          "segment": 0,
+          "frames": 1200
+        },
+        {
+          "stage": "playback_queue_submit",
+          "elapsed_ms": 3753.5306999925524,
+          "segment": 0,
+          "frames": 1200
+        },
+        {
+          "stage": "playback_queue_submit",
+          "elapsed_ms": 3753.6538999993354,
+          "segment": 0,
+          "frames": 1200
+        },
+        {
+          "stage": "playback_queue_submit",
+          "elapsed_ms": 3753.7736000085715,
+          "segment": 0,
+          "frames": 1200
+        },
+        {
+          "stage": "playback_queue_submit",
+          "elapsed_ms": 3753.946000011638,
+          "segment": 0,
+          "frames": 1200
+        },
+        {
+          "stage": "playback_queue_submit",
+          "elapsed_ms": 3754.077099991264,
+          "segment": 0,
+          "frames": 1200
+        },
+        {
+          "stage": "playback_queue_submit",
+          "elapsed_ms": 3754.0840000147,
+          "segment": 0,
+          "frames": 1200
+        },
+        {
+          "stage": "playback_queue_submit",
+          "elapsed_ms": 3754.204500000924,
+          "segment": 0,
+          "frames": 1200
+        },
+        {
+          "stage": "playback_queue_submit",
+          "elapsed_ms": 3754.392700007884,
+          "segment": 0,
+          "frames": 1200
+        },
+        {
+          "stage": "playback_queue_submit",
+          "elapsed_ms": 3754.595000005793,
+          "segment": 0,
+          "frames": 840
+        },
+        {
+          "stage": "tts_job_start",
+          "elapsed_ms": 3755.1227000076324,
+          "segment": 1
+        },
+        {
+          "stage": "tts_worker_submit",
+          "elapsed_ms": 3755.157400009921,
+          "segment": 1
+        },
+        {
+          "stage": "tts_worker_start",
+          "elapsed_ms": 3755.242299987003,
+          "segment": 1
+        },
+        {
+          "stage": "model_lock_wait_start",
+          "elapsed_ms": 3755.791500007035,
+          "segment": 1
+        },
+        {
+          "stage": "model_lock_acquired",
+          "elapsed_ms": 3755.7979999983218,
+          "segment": 1
+        },
+        {
+          "stage": "kokoro_synthesis_start",
+          "elapsed_ms": 3755.8849999913946,
+          "segment": 1
+        },
+        {
+          "stage": "speaker_write_returned",
+          "elapsed_ms": 3848.72889998951,
+          "segment": 0,
+          "physical_audibility_measured": false
+        },
+        {
+          "stage": "speaker_write_start",
+          "elapsed_ms": 3848.7431000103243,
+          "segment": 0,
+          "frames": 1200,
+          "estimated_underflow_ms": 0,
+          "scheduled_avatar_time": null,
+          "physical_audibility_measured": false
+        },
+        {
+          "stage": "speaker_write_returned",
+          "elapsed_ms": 3888.6774000129662,
+          "segment": 0,
+          "physical_audibility_measured": false
+        },
+        {
+          "stage": "speaker_write_start",
+          "elapsed_ms": 3888.690499996301,
+          "segment": 0,
+          "frames": 1200,
+          "estimated_underflow_ms": 0,
+          "scheduled_avatar_time": null,
+          "physical_audibility_measured": false
+        },
+        {
+          "stage": "speaker_write_returned",
+          "elapsed_ms": 3938.779899996007,
+          "segment": 0,
+          "physical_audibility_measured": false
+        },
+        {
+          "stage": "speaker_write_start",
+          "elapsed_ms": 3938.7938999861944,
+          "segment": 0,
+          "frames": 1200,
+          "estimated_underflow_ms": 0,
+          "scheduled_avatar_time": null,
+          "physical_audibility_measured": false
+        },
+        {
+          "stage": "speaker_write_returned",
+          "elapsed_ms": 3978.829100000439,
+          "segment": 0,
+          "physical_audibility_measured": false
+        },
+        {
+          "stage": "speaker_write_start",
+          "elapsed_ms": 3978.84540000814,
+          "segment": 0,
+          "frames": 1200,
+          "estimated_underflow_ms": 0,
+          "scheduled_avatar_time": null,
+          "physical_audibility_measured": false
+        },
+        {
+          "stage": "speaker_write_returned",
+          "elapsed_ms": 4020.281100005377,
+          "segment": 0,
+          "physical_audibility_measured": false
+        },
+        {
+          "stage": "speaker_write_start",
+          "elapsed_ms": 4020.2945999917574,
+          "segment": 0,
+          "frames": 1200,
+          "estimated_underflow_ms": 0,
+          "scheduled_avatar_time": null,
+          "physical_audibility_measured": false
+        },
+        {
+          "stage": "speaker_write_returned",
+          "elapsed_ms": 4059.670599992387,
+          "segment": 0,
+          "physical_audibility_measured": false
+        },
+        {
+          "stage": "speaker_write_start",
+          "elapsed_ms": 4059.6849000139628,
+          "segment": 0,
+          "frames": 1200,
+          "estimated_underflow_ms": 0,
+          "scheduled_avatar_time": null,
+          "physical_audibility_measured": false
+        },
+        {
+          "stage": "speaker_write_returned",
+          "elapsed_ms": 4150.193700013915,
+          "segment": 0,
+          "physical_audibility_measured": false
+        },
+        {
+          "stage": "speaker_write_start",
+          "elapsed_ms": 4150.206899998011,
+          "segment": 0,
+          "frames": 1200,
+          "estimated_underflow_ms": 0,
+          "scheduled_avatar_time": null,
+          "physical_audibility_measured": false
+        },
+        {
+          "stage": "speaker_write_returned",
+          "elapsed_ms": 4190.166499989573,
+          "segment": 0,
+          "physical_audibility_measured": false
+        },
+        {
+          "stage": "speaker_write_start",
+          "elapsed_ms": 4190.182599995751,
+          "segment": 0,
+          "frames": 1200,
+          "estimated_underflow_ms": 0,
+          "scheduled_avatar_time": null,
+          "physical_audibility_measured": false
+        },
+        {
+          "stage": "speaker_write_returned",
+          "elapsed_ms": 4230.138699989766,
+          "segment": 0,
+          "physical_audibility_measured": false
+        },
+        {
+          "stage": "speaker_write_start",
+          "elapsed_ms": 4230.151199997636,
+          "segment": 0,
+          "frames": 1200,
+          "estimated_underflow_ms": 0,
+          "scheduled_avatar_time": null,
+          "physical_audibility_measured": false
+        },
+        {
+          "stage": "speaker_write_returned",
+          "elapsed_ms": 4280.124799988698,
+          "segment": 0,
+          "physical_audibility_measured": false
+        },
+        {
+          "stage": "speaker_write_start",
+          "elapsed_ms": 4280.138500005705,
+          "segment": 0,
+          "frames": 1200,
+          "estimated_underflow_ms": 0,
+          "scheduled_avatar_time": null,
+          "physical_audibility_measured": false
+        },
+        {
+          "stage": "speaker_write_returned",
+          "elapsed_ms": 4320.092100009788,
+          "segment": 0,
+          "physical_audibility_measured": false
+        },
+        {
+          "stage": "speaker_write_start",
+          "elapsed_ms": 4320.105099992361,
+          "segment": 0,
+          "frames": 1200,
+          "estimated_underflow_ms": 0,
+          "scheduled_avatar_time": null,
+          "physical_audibility_measured": false
+        },
+        {
+          "stage": "speaker_write_returned",
+          "elapsed_ms": 4359.472400014056,
+          "segment": 0,
+          "physical_audibility_measured": false
+        },
+        {
+          "stage": "speaker_write_start",
+          "elapsed_ms": 4359.488199988846,
+          "segment": 0,
+          "frames": 1200,
+          "estimated_underflow_ms": 0,
+          "scheduled_avatar_time": null,
+          "physical_audibility_measured": false
+        },
+        {
+          "stage": "speaker_write_returned",
+          "elapsed_ms": 4450.023999990663,
+          "segment": 0,
+          "physical_audibility_measured": false
+        },
+        {
+          "stage": "speaker_write_start",
+          "elapsed_ms": 4450.0370000023395,
+          "segment": 0,
+          "frames": 1200,
+          "estimated_underflow_ms": 0,
+          "scheduled_avatar_time": null,
+          "physical_audibility_measured": false
+        },
+        {
+          "stage": "speaker_write_returned",
+          "elapsed_ms": 4488.483199995244,
+          "segment": 0,
+          "physical_audibility_measured": false
+        },
+        {
+          "stage": "speaker_write_start",
+          "elapsed_ms": 4488.51399999694,
+          "segment": 0,
+          "frames": 1200,
+          "estimated_underflow_ms": 0,
+          "scheduled_avatar_time": null,
+          "physical_audibility_measured": false
+        },
+        {
+          "stage": "speaker_write_returned",
+          "elapsed_ms": 4528.331300010905,
+          "segment": 0,
+          "physical_audibility_measured": false
+        },
+        {
+          "stage": "speaker_write_start",
+          "elapsed_ms": 4528.344599995762,
+          "segment": 0,
+          "frames": 1200,
+          "estimated_underflow_ms": 0,
+          "scheduled_avatar_time": null,
+          "physical_audibility_measured": false
+        },
+        {
+          "stage": "speaker_write_returned",
+          "elapsed_ms": 4578.434399998514,
+          "segment": 0,
+          "physical_audibility_measured": false
+        },
+        {
+          "stage": "speaker_write_start",
+          "elapsed_ms": 4578.4527999931015,
+          "segment": 0,
+          "frames": 1200,
+          "estimated_underflow_ms": 0,
+          "scheduled_avatar_time": null,
+          "physical_audibility_measured": false
+        },
+        {
+          "stage": "speaker_write_returned",
+          "elapsed_ms": 4619.2210000008345,
+          "segment": 0,
+          "physical_audibility_measured": false
+        },
+        {
+          "stage": "speaker_write_start",
+          "elapsed_ms": 4619.239699997706,
+          "segment": 0,
+          "frames": 1200,
+          "estimated_underflow_ms": 0,
+          "scheduled_avatar_time": null,
+          "physical_audibility_measured": false
+        },
+        {
+          "stage": "speaker_write_returned",
+          "elapsed_ms": 4659.9630000127945,
+          "segment": 0,
+          "physical_audibility_measured": false
+        },
+        {
+          "stage": "speaker_write_start",
+          "elapsed_ms": 4659.982100012712,
+          "segment": 0,
+          "frames": 1200,
+          "estimated_underflow_ms": 0,
+          "scheduled_avatar_time": null,
+          "physical_audibility_measured": false
+        },
+        {
+          "stage": "speaker_write_returned",
+          "elapsed_ms": 4749.970100005157,
+          "segment": 0,
+          "physical_audibility_measured": false
+        },
+        {
+          "stage": "speaker_write_start",
+          "elapsed_ms": 4749.992099998053,
+          "segment": 0,
+          "frames": 1200,
+          "estimated_underflow_ms": 0,
+          "scheduled_avatar_time": null,
+          "physical_audibility_measured": false
+        },
+        {
+          "stage": "gemini_turn_end",
+          "elapsed_ms": 4769.592099997681
+        },
+        {
+          "stage": "speaker_write_returned",
+          "elapsed_ms": 4789.836799987825,
+          "segment": 0,
+          "physical_audibility_measured": false
+        },
+        {
+          "stage": "speaker_write_start",
+          "elapsed_ms": 4789.852099987911,
+          "segment": 0,
+          "frames": 1200,
+          "estimated_underflow_ms": 0,
+          "scheduled_avatar_time": null,
+          "physical_audibility_measured": false
+        },
+        {
+          "stage": "speaker_write_returned",
+          "elapsed_ms": 4829.340399999637,
+          "segment": 0,
+          "physical_audibility_measured": false
+        },
+        {
+          "stage": "speaker_write_start",
+          "elapsed_ms": 4829.354299989063,
+          "segment": 0,
+          "frames": 1200,
+          "estimated_underflow_ms": 0,
+          "scheduled_avatar_time": null,
+          "physical_audibility_measured": false
+        },
+        {
+          "stage": "speaker_write_returned",
+          "elapsed_ms": 4869.792699988466,
+          "segment": 0,
+          "physical_audibility_measured": false
+        },
+        {
+          "stage": "speaker_write_start",
+          "elapsed_ms": 4869.807300012326,
+          "segment": 0,
+          "frames": 1200,
+          "estimated_underflow_ms": 0,
+          "scheduled_avatar_time": null,
+          "physical_audibility_measured": false
+        },
+        {
+          "stage": "speaker_write_returned",
+          "elapsed_ms": 4919.80999999214,
+          "segment": 0,
+          "physical_audibility_measured": false
+        },
+        {
+          "stage": "speaker_write_start",
+          "elapsed_ms": 4919.82489998918,
+          "segment": 0,
+          "frames": 1200,
+          "estimated_underflow_ms": 0,
+          "scheduled_avatar_time": null,
+          "physical_audibility_measured": false
+        },
+        {
+          "stage": "speaker_write_returned",
+          "elapsed_ms": 4959.733499999857,
+          "segment": 0,
+          "physical_audibility_measured": false
+        },
+        {
+          "stage": "speaker_write_start",
+          "elapsed_ms": 4959.750300011365,
+          "segment": 0,
+          "frames": 1200,
+          "estimated_underflow_ms": 0,
+          "scheduled_avatar_time": null,
+          "physical_audibility_measured": false
+        },
+        {
+          "stage": "speaker_write_returned",
+          "elapsed_ms": 5039.7569999913685,
+          "segment": 0,
+          "physical_audibility_measured": false
+        },
+        {
+          "stage": "speaker_write_start",
+          "elapsed_ms": 5039.775799989002,
+          "segment": 0,
+          "frames": 1200,
+          "estimated_underflow_ms": 0,
+          "scheduled_avatar_time": null,
+          "physical_audibility_measured": false
+        },
+        {
+          "stage": "speaker_write_returned",
+          "elapsed_ms": 5090.17420001328,
+          "segment": 0,
+          "physical_audibility_measured": false
+        },
+        {
+          "stage": "speaker_write_start",
+          "elapsed_ms": 5090.189600014128,
+          "segment": 0,
+          "frames": 1200,
+          "estimated_underflow_ms": 0,
+          "scheduled_avatar_time": null,
+          "physical_audibility_measured": false
+        },
+        {
+          "stage": "speaker_write_returned",
+          "elapsed_ms": 5129.851600009715,
+          "segment": 0,
+          "physical_audibility_measured": false
+        },
+        {
+          "stage": "speaker_write_start",
+          "elapsed_ms": 5129.889700008789,
+          "segment": 0,
+          "frames": 1200,
+          "estimated_underflow_ms": 0,
+          "scheduled_avatar_time": null,
+          "physical_audibility_measured": false
+        },
+        {
+          "stage": "speaker_write_returned",
+          "elapsed_ms": 5170.123499992769,
+          "segment": 0,
+          "physical_audibility_measured": false
+        },
+        {
+          "stage": "speaker_write_start",
+          "elapsed_ms": 5170.138599991333,
+          "segment": 0,
+          "frames": 1200,
+          "estimated_underflow_ms": 0,
+          "scheduled_avatar_time": null,
+          "physical_audibility_measured": false
+        },
+        {
+          "stage": "speaker_write_returned",
+          "elapsed_ms": 5218.546499992954,
+          "segment": 0,
+          "physical_audibility_measured": false
+        },
+        {
+          "stage": "speaker_write_start",
+          "elapsed_ms": 5218.560300010722,
+          "segment": 0,
+          "frames": 1200,
+          "estimated_underflow_ms": 0,
+          "scheduled_avatar_time": null,
+          "physical_audibility_measured": false
+        },
+        {
+          "stage": "speaker_write_returned",
+          "elapsed_ms": 5300.22890001419,
+          "segment": 0,
+          "physical_audibility_measured": false
+        },
+        {
+          "stage": "speaker_write_start",
+          "elapsed_ms": 5300.246200000402,
+          "segment": 0,
+          "frames": 1200,
+          "estimated_underflow_ms": 0,
+          "scheduled_avatar_time": null,
+          "physical_audibility_measured": false
+        },
+        {
+          "stage": "speaker_write_returned",
+          "elapsed_ms": 5339.316099998541,
+          "segment": 0,
+          "physical_audibility_measured": false
+        },
+        {
+          "stage": "speaker_write_start",
+          "elapsed_ms": 5339.356799988309,
+          "segment": 0,
+          "frames": 1200,
+          "estimated_underflow_ms": 0,
+          "scheduled_avatar_time": null,
+          "physical_audibility_measured": false
+        },
+        {
+          "stage": "speaker_write_returned",
+          "elapsed_ms": 5389.676199993119,
+          "segment": 0,
+          "physical_audibility_measured": false
+        },
+        {
+          "stage": "speaker_write_start",
+          "elapsed_ms": 5389.715600002091,
+          "segment": 0,
+          "frames": 1200,
+          "estimated_underflow_ms": 0,
+          "scheduled_avatar_time": null,
+          "physical_audibility_measured": false
+        },
+        {
+          "stage": "speaker_write_returned",
+          "elapsed_ms": 5429.9794000107795,
+          "segment": 0,
+          "physical_audibility_measured": false
+        },
+        {
+          "stage": "speaker_write_start",
+          "elapsed_ms": 5429.994800011627,
+          "segment": 0,
+          "frames": 1200,
+          "estimated_underflow_ms": 0,
+          "scheduled_avatar_time": null,
+          "physical_audibility_measured": false
+        },
+        {
+          "stage": "speaker_write_returned",
+          "elapsed_ms": 5469.929599988973,
+          "segment": 0,
+          "physical_audibility_measured": false
+        },
+        {
+          "stage": "speaker_write_start",
+          "elapsed_ms": 5469.944200012833,
+          "segment": 0,
+          "frames": 1200,
+          "estimated_underflow_ms": 0,
+          "scheduled_avatar_time": null,
+          "physical_audibility_measured": false
+        },
+        {
+          "stage": "speaker_write_returned",
+          "elapsed_ms": 5509.900600009132,
+          "segment": 0,
+          "physical_audibility_measured": false
+        },
+        {
+          "stage": "speaker_write_start",
+          "elapsed_ms": 5509.914299997035,
+          "segment": 0,
+          "frames": 1200,
+          "estimated_underflow_ms": 0,
+          "scheduled_avatar_time": null,
+          "physical_audibility_measured": false
+        },
+        {
+          "stage": "speaker_write_returned",
+          "elapsed_ms": 5599.848100013332,
+          "segment": 0,
+          "physical_audibility_measured": false
+        },
+        {
+          "stage": "speaker_write_start",
+          "elapsed_ms": 5599.862500006566,
+          "segment": 0,
+          "frames": 1200,
+          "estimated_underflow_ms": 0,
+          "scheduled_avatar_time": null,
+          "physical_audibility_measured": false
+        },
+        {
+          "stage": "speaker_write_returned",
+          "elapsed_ms": 5639.064199989662,
+          "segment": 0,
+          "physical_audibility_measured": false
+        },
+        {
+          "stage": "speaker_write_start",
+          "elapsed_ms": 5639.077700005146,
+          "segment": 0,
+          "frames": 1200,
+          "estimated_underflow_ms": 0,
+          "scheduled_avatar_time": null,
+          "physical_audibility_measured": false
+        },
+        {
+          "stage": "speaker_write_returned",
+          "elapsed_ms": 5679.860100004589,
+          "segment": 0,
+          "physical_audibility_measured": false
+        },
+        {
+          "stage": "speaker_write_start",
+          "elapsed_ms": 5679.875400004676,
+          "segment": 0,
+          "frames": 1200,
+          "estimated_underflow_ms": 0,
+          "scheduled_avatar_time": null,
+          "physical_audibility_measured": false
+        },
+        {
+          "stage": "speaker_write_returned",
+          "elapsed_ms": 5728.85280000628,
+          "segment": 0,
+          "physical_audibility_measured": false
+        },
+        {
+          "stage": "speaker_write_start",
+          "elapsed_ms": 5728.866599994944,
+          "segment": 0,
+          "frames": 1200,
+          "estimated_underflow_ms": 0,
+          "scheduled_avatar_time": null,
+          "physical_audibility_measured": false
+        },
+        {
+          "stage": "speaker_write_returned",
+          "elapsed_ms": 5769.745099998545,
+          "segment": 0,
+          "physical_audibility_measured": false
+        },
+        {
+          "stage": "speaker_write_start",
+          "elapsed_ms": 5769.759199989494,
+          "segment": 0,
+          "frames": 1200,
+          "estimated_underflow_ms": 0,
+          "scheduled_avatar_time": null,
+          "physical_audibility_measured": false
+        },
+        {
+          "stage": "speaker_write_returned",
+          "elapsed_ms": 5809.841799986316,
+          "segment": 0,
+          "physical_audibility_measured": false
+        },
+        {
+          "stage": "speaker_write_start",
+          "elapsed_ms": 5809.884199989028,
+          "segment": 0,
+          "frames": 840,
+          "estimated_underflow_ms": 0,
+          "scheduled_avatar_time": null,
+          "physical_audibility_measured": false
+        },
+        {
+          "stage": "speaker_write_returned",
+          "elapsed_ms": 5859.701100009261,
+          "segment": 0,
+          "physical_audibility_measured": false
+        },
+        {
+          "stage": "kokoro_synthesis_end",
+          "elapsed_ms": 6127.722000004724,
+          "segment": 1,
+          "has_audio": true
+        },
+        {
+          "stage": "kokoro_segment_ready",
+          "elapsed_ms": 6127.726700011408,
+          "segment": 1
+        },
+        {
+          "stage": "dsp_start",
+          "elapsed_ms": 6127.757999987807,
+          "segment": 1
+        },
+        {
+          "stage": "dsp_end",
+          "elapsed_ms": 6400.7034999958705,
+          "segment": 1
+        },
+        {
+          "stage": "boundary_padding_trimmed",
+          "elapsed_ms": 6407.6853999868035,
+          "segment": 1,
+          "trimmed_leading_samples": 8280,
+          "trimmed_trailing_samples": 12120
+        },
+        {
+          "stage": "kokoro_synthesis_start",
+          "elapsed_ms": 6407.689999992726,
+          "segment": 1
+        },
+        {
+          "stage": "kokoro_synthesis_end",
+          "elapsed_ms": 6407.730100007029,
+          "segment": 1,
+          "has_audio": false
+        },
+        {
+          "stage": "pcm_enqueue",
+          "elapsed_ms": 6407.77170000365,
+          "segment": 1
+        },
+        {
+          "stage": "pcm_delivered",
+          "elapsed_ms": 6408.058400003938,
+          "segment": 1
+        },
+        {
+          "stage": "playback_queue_submit",
+          "elapsed_ms": 6408.15279999515,
+          "segment": 1,
+          "frames": 1200
+        },
+        {
+          "stage": "playback_queue_submit",
+          "elapsed_ms": 6408.164799999213,
+          "segment": 1,
+          "frames": 1200
+        },
+        {
+          "stage": "speaker_write_start",
+          "elapsed_ms": 6408.216000010725,
+          "segment": 1,
+          "frames": 1200,
+          "estimated_underflow_ms": 325.2851005527191,
+          "scheduled_avatar_time": null,
+          "physical_audibility_measured": false
+        },
+        {
+          "stage": "playback_queue_submit",
+          "elapsed_ms": 6408.684499998344,
+          "segment": 1,
+          "frames": 1200
+        },
+        {
+          "stage": "playback_queue_submit",
+          "elapsed_ms": 6408.701700012898,
+          "segment": 1,
+          "frames": 1200
+        },
+        {
+          "stage": "speaker_write_returned",
+          "elapsed_ms": 6408.981799992034,
+          "segment": 1,
+          "physical_audibility_measured": false
+        },
+        {
+          "stage": "speaker_write_start",
+          "elapsed_ms": 6408.989999996265,
+          "segment": 1,
+          "frames": 1200,
+          "estimated_underflow_ms": 0,
+          "scheduled_avatar_time": null,
+          "physical_audibility_measured": false
+        },
+        {
+          "stage": "playback_queue_submit",
+          "elapsed_ms": 6409.1097000055015,
+          "segment": 1,
+          "frames": 1200
+        },
+        {
+          "stage": "speaker_write_returned",
+          "elapsed_ms": 6409.387499996228,
+          "segment": 1,
+          "physical_audibility_measured": false
+        },
+        {
+          "stage": "speaker_write_start",
+          "elapsed_ms": 6409.393800015096,
+          "segment": 1,
+          "frames": 1200,
+          "estimated_underflow_ms": 0,
+          "scheduled_avatar_time": null,
+          "physical_audibility_measured": false
+        },
+        {
+          "stage": "playback_queue_submit",
+          "elapsed_ms": 6409.61229999084,
+          "segment": 1,
+          "frames": 1200
+        },
+        {
+          "stage": "playback_queue_submit",
+          "elapsed_ms": 6410.071699996479,
+          "segment": 1,
+          "frames": 1200
+        },
+        {
+          "stage": "playback_queue_submit",
+          "elapsed_ms": 6410.079799999949,
+          "segment": 1,
+          "frames": 1200
+        },
+        {
+          "stage": "playback_queue_submit",
+          "elapsed_ms": 6410.085500014247,
+          "segment": 1,
+          "frames": 1200
+        },
+        {
+          "stage": "playback_queue_submit",
+          "elapsed_ms": 6410.092600010103,
+          "segment": 1,
+          "frames": 1200
+        },
+        {
+          "stage": "speaker_write_returned",
+          "elapsed_ms": 6410.135200014338,
+          "segment": 1,
+          "physical_audibility_measured": false
+        },
+        {
+          "stage": "speaker_write_start",
+          "elapsed_ms": 6410.141100001056,
+          "segment": 1,
+          "frames": 1200,
+          "estimated_underflow_ms": 0,
+          "scheduled_avatar_time": null,
+          "physical_audibility_measured": false
+        },
+        {
+          "stage": "playback_queue_submit",
+          "elapsed_ms": 6410.2694999892265,
+          "segment": 1,
+          "frames": 1200
+        },
+        {
+          "stage": "playback_queue_submit",
+          "elapsed_ms": 6410.39410000667,
+          "segment": 1,
+          "frames": 1200
+        },
+        {
+          "stage": "playback_queue_submit",
+          "elapsed_ms": 6410.517200012691,
+          "segment": 1,
+          "frames": 1200
+        },
+        {
+          "stage": "playback_queue_submit",
+          "elapsed_ms": 6410.639500012621,
+          "segment": 1,
+          "frames": 1200
+        },
+        {
+          "stage": "playback_queue_submit",
+          "elapsed_ms": 6410.859800002072,
+          "segment": 1,
+          "frames": 1200
+        },
+        {
+          "stage": "playback_queue_submit",
+          "elapsed_ms": 6411.063300009118,
+          "segment": 1,
+          "frames": 1200
+        },
+        {
+          "stage": "playback_queue_submit",
+          "elapsed_ms": 6411.0706000064965,
+          "segment": 1,
+          "frames": 1200
+        },
+        {
+          "stage": "speaker_write_returned",
+          "elapsed_ms": 6411.11680000904,
+          "segment": 1,
+          "physical_audibility_measured": false
+        },
+        {
+          "stage": "speaker_write_start",
+          "elapsed_ms": 6411.122499994235,
+          "segment": 1,
+          "frames": 1200,
+          "estimated_underflow_ms": 0,
+          "scheduled_avatar_time": null,
+          "physical_audibility_measured": false
+        },
+        {
+          "stage": "playback_queue_submit",
+          "elapsed_ms": 6411.248099990189,
+          "segment": 1,
+          "frames": 1200
+        },
+        {
+          "stage": "playback_queue_submit",
+          "elapsed_ms": 6411.256199993659,
+          "segment": 1,
+          "frames": 1200
+        },
+        {
+          "stage": "playback_queue_submit",
+          "elapsed_ms": 6411.400200013304,
+          "segment": 1,
+          "frames": 1200
+        },
+        {
+          "stage": "playback_queue_submit",
+          "elapsed_ms": 6411.569399992004,
+          "segment": 1,
+          "frames": 1200
+        },
+        {
+          "stage": "playback_queue_submit",
+          "elapsed_ms": 6411.700299999211,
+          "segment": 1,
+          "frames": 1200
+        },
+        {
+          "stage": "playback_queue_submit",
+          "elapsed_ms": 6411.707199993543,
+          "segment": 1,
+          "frames": 1200
+        },
+        {
+          "stage": "playback_queue_submit",
+          "elapsed_ms": 6411.873300006846,
+          "segment": 1,
+          "frames": 1200
+        },
+        {
+          "stage": "playback_queue_submit",
+          "elapsed_ms": 6412.002700002631,
+          "segment": 1,
+          "frames": 1200
+        },
+        {
+          "stage": "playback_queue_submit",
+          "elapsed_ms": 6412.009499996202,
+          "segment": 1,
+          "frames": 1200
+        },
+        {
+          "stage": "playback_queue_submit",
+          "elapsed_ms": 6412.129600008484,
+          "segment": 1,
+          "frames": 1200
+        },
+        {
+          "stage": "playback_queue_submit",
+          "elapsed_ms": 6412.320100003853,
+          "segment": 1,
+          "frames": 1200
+        },
+        {
+          "stage": "playback_queue_submit",
+          "elapsed_ms": 6412.449499999639,
+          "segment": 1,
+          "frames": 1200
+        },
+        {
+          "stage": "playback_queue_submit",
+          "elapsed_ms": 6412.4562999932095,
+          "segment": 1,
+          "frames": 1200
+        },
+        {
+          "stage": "playback_queue_submit",
+          "elapsed_ms": 6412.624699994922,
+          "segment": 1,
+          "frames": 1200
+        },
+        {
+          "stage": "playback_queue_submit",
+          "elapsed_ms": 6412.753899989184,
+          "segment": 1,
+          "frames": 1200
+        },
+        {
+          "stage": "playback_queue_submit",
+          "elapsed_ms": 6412.76080001262,
+          "segment": 1,
+          "frames": 1200
+        },
+        {
+          "stage": "playback_queue_submit",
+          "elapsed_ms": 6412.882700009504,
+          "segment": 1,
+          "frames": 1200
+        },
+        {
+          "stage": "playback_queue_submit",
+          "elapsed_ms": 6413.049499999033,
+          "segment": 1,
+          "frames": 1200
+        },
+        {
+          "stage": "playback_queue_submit",
+          "elapsed_ms": 6413.181400013855,
+          "segment": 1,
+          "frames": 1200
+        },
+        {
+          "stage": "playback_queue_submit",
+          "elapsed_ms": 6413.188300008187,
+          "segment": 1,
+          "frames": 1200
+        },
+        {
+          "stage": "playback_queue_submit",
+          "elapsed_ms": 6413.355600001523,
+          "segment": 1,
+          "frames": 1200
+        },
+        {
+          "stage": "playback_queue_submit",
+          "elapsed_ms": 6413.486600009492,
+          "segment": 1,
+          "frames": 1200
+        },
+        {
+          "stage": "playback_queue_submit",
+          "elapsed_ms": 6413.493400003063,
+          "segment": 1,
+          "frames": 1200
+        },
+        {
+          "stage": "playback_queue_submit",
+          "elapsed_ms": 6413.801399990916,
+          "segment": 1,
+          "frames": 1200
+        },
+        {
+          "stage": "playback_queue_submit",
+          "elapsed_ms": 6414.261199999601,
+          "segment": 1,
+          "frames": 600
+        },
+        {
+          "stage": "synthesis_complete",
+          "elapsed_ms": 6414.332699991064
+        },
+        {
+          "stage": "speaker_write_returned",
+          "elapsed_ms": 6478.429999988293,
+          "segment": 1,
+          "physical_audibility_measured": false
+        },
+        {
+          "stage": "speaker_write_start",
+          "elapsed_ms": 6478.443300002255,
+          "segment": 1,
+          "frames": 1200,
+          "estimated_underflow_ms": 0,
+          "scheduled_avatar_time": null,
+          "physical_audibility_measured": false
+        },
+        {
+          "stage": "speaker_write_returned",
+          "elapsed_ms": 6518.451799987815,
+          "segment": 1,
+          "physical_audibility_measured": false
+        },
+        {
+          "stage": "speaker_write_start",
+          "elapsed_ms": 6518.466100009391,
+          "segment": 1,
+          "frames": 1200,
+          "estimated_underflow_ms": 0,
+          "scheduled_avatar_time": null,
+          "physical_audibility_measured": false
+        },
+        {
+          "stage": "speaker_write_returned",
+          "elapsed_ms": 6558.581099990988,
+          "segment": 1,
+          "physical_audibility_measured": false
+        },
+        {
+          "stage": "speaker_write_start",
+          "elapsed_ms": 6558.604399993783,
+          "segment": 1,
+          "frames": 1200,
+          "estimated_underflow_ms": 0,
+          "scheduled_avatar_time": null,
+          "physical_audibility_measured": false
+        },
+        {
+          "stage": "speaker_write_returned",
+          "elapsed_ms": 6648.545000003651,
+          "segment": 1,
+          "physical_audibility_measured": false
+        },
+        {
+          "stage": "speaker_write_start",
+          "elapsed_ms": 6648.566999996547,
+          "segment": 1,
+          "frames": 1200,
+          "estimated_underflow_ms": 0,
+          "scheduled_avatar_time": null,
+          "physical_audibility_measured": false
+        },
+        {
+          "stage": "speaker_write_returned",
+          "elapsed_ms": 6688.526300014928,
+          "segment": 1,
+          "physical_audibility_measured": false
+        },
+        {
+          "stage": "speaker_write_start",
+          "elapsed_ms": 6688.5470999986865,
+          "segment": 1,
+          "frames": 1200,
+          "estimated_underflow_ms": 0,
+          "scheduled_avatar_time": null,
+          "physical_audibility_measured": false
+        },
+        {
+          "stage": "speaker_write_returned",
+          "elapsed_ms": 6728.547300008358,
+          "segment": 1,
+          "physical_audibility_measured": false
+        },
+        {
+          "stage": "speaker_write_start",
+          "elapsed_ms": 6728.570100007346,
+          "segment": 1,
+          "frames": 1200,
+          "estimated_underflow_ms": 0,
+          "scheduled_avatar_time": null,
+          "physical_audibility_measured": false
+        },
+        {
+          "stage": "speaker_write_returned",
+          "elapsed_ms": 6778.629500011448,
+          "segment": 1,
+          "physical_audibility_measured": false
+        },
+        {
+          "stage": "speaker_write_start",
+          "elapsed_ms": 6778.652300010435,
+          "segment": 1,
+          "frames": 1200,
+          "estimated_underflow_ms": 0,
+          "scheduled_avatar_time": null,
+          "physical_audibility_measured": false
+        },
+        {
+          "stage": "speaker_write_returned",
+          "elapsed_ms": 6818.561599997338,
+          "segment": 1,
+          "physical_audibility_measured": false
+        },
+        {
+          "stage": "speaker_write_start",
+          "elapsed_ms": 6818.583499989472,
+          "segment": 1,
+          "frames": 1200,
+          "estimated_underflow_ms": 0,
+          "scheduled_avatar_time": null,
+          "physical_audibility_measured": false
+        },
+        {
+          "stage": "speaker_write_returned",
+          "elapsed_ms": 6858.582099986961,
+          "segment": 1,
+          "physical_audibility_measured": false
+        },
+        {
+          "stage": "speaker_write_start",
+          "elapsed_ms": 6858.605399989756,
+          "segment": 1,
+          "frames": 1200,
+          "estimated_underflow_ms": 0,
+          "scheduled_avatar_time": null,
+          "physical_audibility_measured": false
+        },
+        {
+          "stage": "speaker_write_returned",
+          "elapsed_ms": 6948.5150999971665,
+          "segment": 1,
+          "physical_audibility_measured": false
+        },
+        {
+          "stage": "speaker_write_start",
+          "elapsed_ms": 6948.535800009267,
+          "segment": 1,
+          "frames": 1200,
+          "estimated_underflow_ms": 0,
+          "scheduled_avatar_time": null,
+          "physical_audibility_measured": false
+        },
+        {
+          "stage": "speaker_write_returned",
+          "elapsed_ms": 6988.582099991618,
+          "segment": 1,
+          "physical_audibility_measured": false
+        },
+        {
+          "stage": "speaker_write_start",
+          "elapsed_ms": 6988.605099992128,
+          "segment": 1,
+          "frames": 1200,
+          "estimated_underflow_ms": 0,
+          "scheduled_avatar_time": null,
+          "physical_audibility_measured": false
+        },
+        {
+          "stage": "speaker_write_returned",
+          "elapsed_ms": 7028.62220001407,
+          "segment": 1,
+          "physical_audibility_measured": false
+        },
+        {
+          "stage": "speaker_write_start",
+          "elapsed_ms": 7028.644400008488,
+          "segment": 1,
+          "frames": 1200,
+          "estimated_underflow_ms": 0,
+          "scheduled_avatar_time": null,
+          "physical_audibility_measured": false
+        },
+        {
+          "stage": "speaker_write_returned",
+          "elapsed_ms": 7068.596700002672,
+          "segment": 1,
+          "physical_audibility_measured": false
+        },
+        {
+          "stage": "speaker_write_start",
+          "elapsed_ms": 7068.619099998614,
+          "segment": 1,
+          "frames": 1200,
+          "estimated_underflow_ms": 0,
+          "scheduled_avatar_time": null,
+          "physical_audibility_measured": false
+        },
+        {
+          "stage": "speaker_write_returned",
+          "elapsed_ms": 7118.5903000005055,
+          "segment": 1,
+          "physical_audibility_measured": false
+        },
+        {
+          "stage": "speaker_write_start",
+          "elapsed_ms": 7118.61219999264,
+          "segment": 1,
+          "frames": 1200,
+          "estimated_underflow_ms": 0,
+          "scheduled_avatar_time": null,
+          "physical_audibility_measured": false
+        },
+        {
+          "stage": "speaker_write_returned",
+          "elapsed_ms": 7158.530999993673,
+          "segment": 1,
+          "physical_audibility_measured": false
+        },
+        {
+          "stage": "speaker_write_start",
+          "elapsed_ms": 7158.552300010342,
+          "segment": 1,
+          "frames": 1200,
+          "estimated_underflow_ms": 0,
+          "scheduled_avatar_time": null,
+          "physical_audibility_measured": false
+        },
+        {
+          "stage": "speaker_write_returned",
+          "elapsed_ms": 7248.580199986463,
+          "segment": 1,
+          "physical_audibility_measured": false
+        },
+        {
+          "stage": "speaker_write_start",
+          "elapsed_ms": 7248.603499989258,
+          "segment": 1,
+          "frames": 1200,
+          "estimated_underflow_ms": 0,
+          "scheduled_avatar_time": null,
+          "physical_audibility_measured": false
+        },
+        {
+          "stage": "speaker_write_returned",
+          "elapsed_ms": 7288.534299994353,
+          "segment": 1,
+          "physical_audibility_measured": false
+        },
+        {
+          "stage": "speaker_write_start",
+          "elapsed_ms": 7288.556499988772,
+          "segment": 1,
+          "frames": 1200,
+          "estimated_underflow_ms": 0,
+          "scheduled_avatar_time": null,
+          "physical_audibility_measured": false
+        },
+        {
+          "stage": "speaker_write_returned",
+          "elapsed_ms": 7328.523400006816,
+          "segment": 1,
+          "physical_audibility_measured": false
+        },
+        {
+          "stage": "speaker_write_start",
+          "elapsed_ms": 7328.545600001235,
+          "segment": 1,
+          "frames": 1200,
+          "estimated_underflow_ms": 0,
+          "scheduled_avatar_time": null,
+          "physical_audibility_measured": false
+        },
+        {
+          "stage": "speaker_write_returned",
+          "elapsed_ms": 7368.559399998048,
+          "segment": 1,
+          "physical_audibility_measured": false
+        },
+        {
+          "stage": "speaker_write_start",
+          "elapsed_ms": 7368.582299997797,
+          "segment": 1,
+          "frames": 1200,
+          "estimated_underflow_ms": 0,
+          "scheduled_avatar_time": null,
+          "physical_audibility_measured": false
+        },
+        {
+          "stage": "speaker_write_returned",
+          "elapsed_ms": 7418.4970000060275,
+          "segment": 1,
+          "physical_audibility_measured": false
+        },
+        {
+          "stage": "speaker_write_start",
+          "elapsed_ms": 7418.517799989786,
+          "segment": 1,
+          "frames": 1200,
+          "estimated_underflow_ms": 0,
+          "scheduled_avatar_time": null,
+          "physical_audibility_measured": false
+        },
+        {
+          "stage": "speaker_write_returned",
+          "elapsed_ms": 7498.546299990267,
+          "segment": 1,
+          "physical_audibility_measured": false
+        },
+        {
+          "stage": "speaker_write_start",
+          "elapsed_ms": 7498.56720000389,
+          "segment": 1,
+          "frames": 1200,
+          "estimated_underflow_ms": 0,
+          "scheduled_avatar_time": null,
+          "physical_audibility_measured": false
+        },
+        {
+          "stage": "speaker_write_returned",
+          "elapsed_ms": 7538.647999987006,
+          "segment": 1,
+          "physical_audibility_measured": false
+        },
+        {
+          "stage": "speaker_write_start",
+          "elapsed_ms": 7538.6720999958925,
+          "segment": 1,
+          "frames": 1200,
+          "estimated_underflow_ms": 0,
+          "scheduled_avatar_time": null,
+          "physical_audibility_measured": false
+        },
+        {
+          "stage": "speaker_write_returned",
+          "elapsed_ms": 7588.590400002431,
+          "segment": 1,
+          "physical_audibility_measured": false
+        },
+        {
+          "stage": "speaker_write_start",
+          "elapsed_ms": 7588.612999999896,
+          "segment": 1,
+          "frames": 1200,
+          "estimated_underflow_ms": 0,
+          "scheduled_avatar_time": null,
+          "physical_audibility_measured": false
+        },
+        {
+          "stage": "speaker_write_returned",
+          "elapsed_ms": 7628.616600006353,
+          "segment": 1,
+          "physical_audibility_measured": false
+        },
+        {
+          "stage": "speaker_write_start",
+          "elapsed_ms": 7628.640200011432,
+          "segment": 1,
+          "frames": 1200,
+          "estimated_underflow_ms": 0,
+          "scheduled_avatar_time": null,
+          "physical_audibility_measured": false
+        },
+        {
+          "stage": "speaker_write_returned",
+          "elapsed_ms": 7668.55800000485,
+          "segment": 1,
+          "physical_audibility_measured": false
+        },
+        {
+          "stage": "speaker_write_start",
+          "elapsed_ms": 7668.580199999269,
+          "segment": 1,
+          "frames": 1200,
+          "estimated_underflow_ms": 0,
+          "scheduled_avatar_time": null,
+          "physical_audibility_measured": false
+        },
+        {
+          "stage": "speaker_write_returned",
+          "elapsed_ms": 7708.617399999639,
+          "segment": 1,
+          "physical_audibility_measured": false
+        },
+        {
+          "stage": "speaker_write_start",
+          "elapsed_ms": 7708.640800003195,
+          "segment": 1,
+          "frames": 1200,
+          "estimated_underflow_ms": 0,
+          "scheduled_avatar_time": null,
+          "physical_audibility_measured": false
+        },
+        {
+          "stage": "speaker_write_returned",
+          "elapsed_ms": 7798.614900006214,
+          "segment": 1,
+          "physical_audibility_measured": false
+        },
+        {
+          "stage": "speaker_write_start",
+          "elapsed_ms": 7798.6391999875195,
+          "segment": 1,
+          "frames": 1200,
+          "estimated_underflow_ms": 0,
+          "scheduled_avatar_time": null,
+          "physical_audibility_measured": false
+        },
+        {
+          "stage": "speaker_write_returned",
+          "elapsed_ms": 7838.451899995562,
+          "segment": 1,
+          "physical_audibility_measured": false
+        },
+        {
+          "stage": "speaker_write_start",
+          "elapsed_ms": 7838.476300006732,
+          "segment": 1,
+          "frames": 1200,
+          "estimated_underflow_ms": 0,
+          "scheduled_avatar_time": null,
+          "physical_audibility_measured": false
+        },
+        {
+          "stage": "speaker_write_returned",
+          "elapsed_ms": 7888.519400003133,
+          "segment": 1,
+          "physical_audibility_measured": false
+        },
+        {
+          "stage": "speaker_write_start",
+          "elapsed_ms": 7888.540599989938,
+          "segment": 1,
+          "frames": 1200,
+          "estimated_underflow_ms": 0,
+          "scheduled_avatar_time": null,
+          "physical_audibility_measured": false
+        },
+        {
+          "stage": "speaker_write_returned",
+          "elapsed_ms": 7928.536699997494,
+          "segment": 1,
+          "physical_audibility_measured": false
+        },
+        {
+          "stage": "speaker_write_start",
+          "elapsed_ms": 7928.558299987344,
+          "segment": 1,
+          "frames": 1200,
+          "estimated_underflow_ms": 0,
+          "scheduled_avatar_time": null,
+          "physical_audibility_measured": false
+        },
+        {
+          "stage": "speaker_write_returned",
+          "elapsed_ms": 7968.556900013937,
+          "segment": 1,
+          "physical_audibility_measured": false
+        },
+        {
+          "stage": "speaker_write_start",
+          "elapsed_ms": 7968.579600012163,
+          "segment": 1,
+          "frames": 1200,
+          "estimated_underflow_ms": 0,
+          "scheduled_avatar_time": null,
+          "physical_audibility_measured": false
+        },
+        {
+          "stage": "speaker_write_returned",
+          "elapsed_ms": 8008.625799993752,
+          "segment": 1,
+          "physical_audibility_measured": false
+        },
+        {
+          "stage": "speaker_write_start",
+          "elapsed_ms": 8008.649900002638,
+          "segment": 1,
+          "frames": 1200,
+          "estimated_underflow_ms": 0,
+          "scheduled_avatar_time": null,
+          "physical_audibility_measured": false
+        },
+        {
+          "stage": "speaker_write_returned",
+          "elapsed_ms": 8098.428700002842,
+          "segment": 1,
+          "physical_audibility_measured": false
+        },
+        {
+          "stage": "speaker_write_start",
+          "elapsed_ms": 8098.445000010543,
+          "segment": 1,
+          "frames": 1200,
+          "estimated_underflow_ms": 0,
+          "scheduled_avatar_time": null,
+          "physical_audibility_measured": false
+        },
+        {
+          "stage": "speaker_write_returned",
+          "elapsed_ms": 8138.589999987744,
+          "segment": 1,
+          "physical_audibility_measured": false
+        },
+        {
+          "stage": "speaker_write_start",
+          "elapsed_ms": 8138.612100010505,
+          "segment": 1,
+          "frames": 1200,
+          "estimated_underflow_ms": 0,
+          "scheduled_avatar_time": null,
+          "physical_audibility_measured": false
+        },
+        {
+          "stage": "speaker_write_returned",
+          "elapsed_ms": 8178.5809000139125,
+          "segment": 1,
+          "physical_audibility_measured": false
+        },
+        {
+          "stage": "speaker_write_start",
+          "elapsed_ms": 8178.606000001309,
+          "segment": 1,
+          "frames": 1200,
+          "estimated_underflow_ms": 0,
+          "scheduled_avatar_time": null,
+          "physical_audibility_measured": false
+        },
+        {
+          "stage": "speaker_write_returned",
+          "elapsed_ms": 8228.54740000912,
+          "segment": 1,
+          "physical_audibility_measured": false
+        },
+        {
+          "stage": "speaker_write_start",
+          "elapsed_ms": 8228.568399994401,
+          "segment": 1,
+          "frames": 1200,
+          "estimated_underflow_ms": 0,
+          "scheduled_avatar_time": null,
+          "physical_audibility_measured": false
+        },
+        {
+          "stage": "speaker_write_returned",
+          "elapsed_ms": 8268.551699991804,
+          "segment": 1,
+          "physical_audibility_measured": false
+        },
+        {
+          "stage": "speaker_write_start",
+          "elapsed_ms": 8268.575299996883,
+          "segment": 1,
+          "frames": 600,
+          "estimated_underflow_ms": 0,
+          "scheduled_avatar_time": null,
+          "physical_audibility_measured": false
+        },
+        {
+          "stage": "speaker_write_returned",
+          "elapsed_ms": 8308.660500013502,
+          "segment": 1,
+          "physical_audibility_measured": false
+        }
+      ],
+      "summary": {
+        "points_ms": {
+          "first_transcript": 0.043400010326877236,
+          "last_transcript_for_first_phrase": 757.0436999958474,
+          "phrase_ready": 773.7598000094295,
+          "tts_job_start": 773.9754999929573,
+          "worker_submit": 774.0529000002425,
+          "tts_worker_start": 774.3059000058565,
+          "model_lock_wait_start": 779.5331999950577,
+          "model_lock_acquired": 779.5505000103731,
+          "kokoro_start": 779.7270999872126,
+          "kokoro_end": 3433.0898000043817,
+          "dsp_start": 3433.1521000131033,
+          "dsp_end": 3737.4117000144906,
+          "pcm_enqueue": 3747.410400013905,
+          "pcm_delivered": 3747.7627999905962,
+          "playback_queue": 3747.8640000044834,
+          "playback_write": 3747.929800010752,
+          "live_turn_end": 4769.592099997681
+        },
+        "durations_ms": {
+          "phrase_accumulation_ms": 757.0002999855205,
+          "segmentation_after_last_update_ms": 16.716100013582036,
+          "bridge_queue_wait_ms": 0.2156999835278839,
+          "provider_setup_ms": 0.07740000728517771,
+          "worker_queue_wait_ms": 0.2530000056140125,
+          "worker_setup_ms": 5.2272999892011285,
+          "model_lock_wait_ms": 0.017300015315413475,
+          "pre_inference_setup_ms": 0.17659997683949769,
+          "kokoro_inference_ms": 2653.362700017169,
+          "conversion_before_dsp_ms": 0.06230000872164965,
+          "ultron_dsp_ms": 304.2596000013873,
+          "pcm_preparation_ms": 9.998699999414384,
+          "provider_delivery_ms": 0.35239997669123113,
+          "receive_queue_handoff_ms": 0.10120001388713717,
+          "playback_queue_wait_ms": 0.06580000626854599,
+          "first_text_to_pcm_ms": 3747.7193999802694,
+          "first_text_to_playback_ms": 3747.886400000425,
+          "pcm_minus_live_turn_end_ms": -1021.8293000070844
+        },
+        "cached_audio": false
+      }
+    }
+  ],
+  "cpu_prepacked": false,
+  "latency_settings": {
+    "first_phrase_chars": 72,
+    "phrase_chars": 160,
+    "flush_ms": 180.0,
+    "min_words": 4,
+    "cpu_threads": 4,
+    "trace_enabled": true,
+    "punctuation_grace_ms": 20.0,
+    "cpu_prepack": false,
+    "parallel_dsp": false
+  }
+}

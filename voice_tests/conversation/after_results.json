@@ -1,0 +1,233 @@
+{
+  "phase": "after",
+  "live_network": false,
+  "physical_speaker": false,
+  "listening_review": "Not available in this tool session; WAVs require human audition.",
+  "source_texts": [
+    "World Cup",
+    "Tickets for the World Cup final are expected to be quite costly.",
+    "Artificial intelligence is changing the way we interact with technology.",
+    "The system is operating normally.",
+    "I will take care of that immediately."
+  ],
+  "results": {
+    "short": {
+      "phrases": [
+        "The system is operating normally."
+      ],
+      "first_pcm_ms": 3274.241400009487,
+      "repeat_cache_hit": false,
+      "estimated_first_speech_ms": 3304.241400009487,
+      "estimated_playout_underflows_ms": [],
+      "audio": {
+        "seconds": 2.38,
+        "peak_dbfs": -4.376572300867666,
+        "leading_quiet_ms": 30.0,
+        "trailing_quiet_ms": 200.0,
+        "clipped_samples": 0
+      },
+      "stages": [
+        {
+          "text": "The system is operating normally.",
+          "synthesis_start": 0.15701310001895763,
+          "speed": 0.9,
+          "phonemes": [
+            "\u00f0\u0259 s\u02c8\u026ast\u0259m \u026az \u02c8\u0251p\u0259\u0279\u02ccAT\u026a\u014b n\u02c8\u0254\u0279m\u0259li."
+          ],
+          "synthesis_end": 2.951291500008665,
+          "dsp": [
+            {
+              "start": 2.9513774000224657,
+              "end": 3.2641415999969468
+            }
+          ]
+        }
+      ]
+    },
+    "world_cup": {
+      "phrases": [
+        "Tickets for the World Cup final are expected to be quite costly."
+      ],
+      "first_pcm_ms": 5395.195299992338,
+      "repeat_cache_hit": false,
+      "estimated_first_speech_ms": 5415.195299992338,
+      "estimated_playout_underflows_ms": [],
+      "audio": {
+        "seconds": 4.29,
+        "peak_dbfs": -4.986247068933618,
+        "leading_quiet_ms": 20.0,
+        "trailing_quiet_ms": 90.0,
+        "clipped_samples": 0
+      },
+      "stages": [
+        {
+          "text": "Tickets for the World Cup final are expected to be quite costly.",
+          "synthesis_start": 0.5403554999793414,
+          "speed": 0.9,
+          "phonemes": [
+            "t\u02c8\u026ak\u0259ts f\u0254\u0279 \u00f0\u0259 w\u02c8\u025c\u0279ld k\u02c8\u028cp f\u02c8In\u1d4al \u0251\u0279 \u026aksp\u02c8\u025bkt\u1d7bd t\u0259 bi kw\u02c8It k\u02c8\u0254stli."
+          ],
+          "synthesis_end": 4.929946499993093,
+          "dsp": [
+            {
+              "start": 4.930001100001391,
+              "end": 5.381488699989859
+            }
+          ]
+        }
+      ]
+    },
+    "multiple": {
+      "phrases": [
+        "The system is operating normally.",
+        "I will take care of that immediately."
+      ],
+      "first_pcm_ms": 20.66369997919537,
+      "repeat_cache_hit": false,
+      "estimated_first_speech_ms": 50.66369997919537,
+      "estimated_playout_underflows_ms": [
+        617.3863000050188
+      ],
+      "audio": {
+        "seconds": 4.425,
+        "peak_dbfs": -4.376572300867666,
+        "leading_quiet_ms": 30.0,
+        "trailing_quiet_ms": 110.0,
+        "clipped_samples": 0
+      },
+      "stages": [
+        {
+          "text": "I will take care of that immediately.",
+          "synthesis_start": 0.2806102999893483,
+          "speed": 0.9,
+          "phonemes": [
+            "\u02ccI w\u026al t\u02c8Ak k\u02c8\u025b\u0279 \u028cv \u00f0\u02c8\u00e6t \u026am\u02c8idi\u0259tli."
+          ],
+          "synthesis_end": 2.7184589999960735,
+          "dsp": [
+            {
+              "start": 2.718524800002342,
+              "end": 3.0104376999952365
+            }
+          ]
+        }
+      ]
+    },
+    "long": {
+      "phrases": [
+        "Artificial intelligence is changing the way we interact with technology.",
+        "It can process complex information,",
+        "but context and careful reasoning remain essential.",
+        "I will explain the next steps clearly,",
+        "and we can review the results together."
+      ],
+      "first_pcm_ms": 5620.282699994277,
+      "repeat_cache_hit": false,
+      "estimated_first_speech_ms": 5640.282699994277,
+      "estimated_playout_underflows_ms": [
+        331.7070999786722
+      ],
+      "audio": {
+        "seconds": 15.525,
+        "peak_dbfs": -3.6796429333737493,
+        "leading_quiet_ms": 20.0,
+        "trailing_quiet_ms": 160.0,
+        "clipped_samples": 0
+      },
+      "stages": [
+        {
+          "text": "Artificial intelligence is changing the way we interact with technology.",
+          "synthesis_start": 0.0014809999847784638,
+          "speed": 0.9,
+          "phonemes": [
+            "\u02cc\u0251\u0279T\u0259f\u02c8\u026a\u0283\u1d4al \u026ant\u02c8\u025bl\u0259\u02a4\u1d4ans \u026az \u02a7\u02c8An\u02a4\u026a\u014b \u00f0\u0259 w\u02c8A wi \u02cc\u026ant\u0259\u0279\u02c8\u00e6kt w\u026a\u00f0 t\u025bkn\u02c8\u0251l\u0259\u02a4i."
+          ],
+          "synthesis_end": 5.098922899982426,
+          "dsp": [
+            {
+              "start": 5.098969699989539,
+              "end": 5.604913099989062
+            }
+          ]
+        },
+        {
+          "text": "It can process complex information,",
+          "synthesis_start": 5.6326091999944765,
+          "speed": 0.9,
+          "phonemes": [
+            "\u02cc\u026at k\u00e6n p\u0279\u02c8\u0251s\u02cc\u025bs k\u02c8\u0251mpl\u02cc\u025bks \u02cc\u026anf\u0259\u0279m\u02c8A\u0283\u0259n,"
+          ],
+          "synthesis_end": 8.442064199974993,
+          "dsp": [
+            {
+              "start": 8.442114499979652,
+              "end": 8.751340499991784
+            }
+          ]
+        },
+        {
+          "text": "but context and careful reasoning remain essential.",
+          "synthesis_start": 8.768205599975772,
+          "speed": 0.9,
+          "phonemes": [
+            "b\u02cc\u028ct k\u02c8\u0251nt\u025bkst \u00e6nd k\u02c8\u025b\u0279f\u1d4al \u0279\u02c8iz\u0259n\u026a\u014b \u0279\u0259m\u02c8An \u0259s\u02c8\u025bn\u02a7\u1d4al."
+          ],
+          "synthesis_end": 12.352627299987944,
+          "dsp": [
+            {
+              "start": 12.352673799992772,
+              "end": 12.728181999991648
+            }
+          ]
+        },
+        {
+          "text": "I will explain the next steps clearly,",
+          "synthesis_start": 12.749753899988718,
+          "speed": 0.9,
+          "phonemes": [
+            "\u02ccI w\u026al \u026akspl\u02c8An \u00f0\u0259 n\u02c8\u025bkst st\u02c8\u025bps kl\u02c8\u026a\u0279li,"
+          ],
+          "synthesis_end": 15.558852399990428,
+          "dsp": [
+            {
+              "start": 15.558901699987473,
+              "end": 15.853460599988466
+            }
+          ]
+        },
+        {
+          "text": "and we can review the results together.",
+          "synthesis_start": 15.868383699998958,
+          "speed": 0.9,
+          "phonemes": [
+            "\u00e6nd wi k\u00e6n \u0279\u0259vj\u02c8u \u00f0\u0259 \u0279\u0259z\u02c8\u028clts t\u0259\u0261\u02c8\u025b\u00f0\u0259\u0279."
+          ],
+          "synthesis_end": 18.83462479998707,
+          "dsp": [
+            {
+              "start": 18.834683900000528,
+              "end": 19.1338874999783
+            }
+          ]
+        }
+      ]
+    },
+    "rapid_repeat": {
+      "phrases": [
+        "The system is operating normally."
+      ],
+      "first_pcm_ms": 22.175499994773418,
+      "repeat_cache_hit": true,
+      "estimated_first_speech_ms": 52.17549999477342,
+      "estimated_playout_underflows_ms": [],
+      "audio": {
+        "seconds": 2.38,
+        "peak_dbfs": -4.376572300867666,
+        "leading_quiet_ms": 30.0,
+        "trailing_quiet_ms": 200.0,
+        "clipped_samples": 0
+      },
+      "stages": []
+    }
+  }
+}

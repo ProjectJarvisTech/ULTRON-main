@@ -1,0 +1,89 @@
+[
+  {
+    "phonemes": "t\u02c8\u026ak\u0259ts f\u0254\u0279 \u00f0\u0259 w\u02c8\u025c\u0279ld k\u02c8\u028cp f\u02c8In\u1d4al \u0251\u0279 \u026aksp\u02c8\u025bkt\u1d7bd t\u0259 bi kw\u02c8It k\u02c8\u0254stli.",
+    "tokens": [
+      {
+        "word": "Tickets",
+        "phonemes": "t\u02c8\u026ak\u0259ts",
+        "start_seconds": 0.4,
+        "end_seconds": 0.825
+      },
+      {
+        "word": "for",
+        "phonemes": "f\u0254\u0279",
+        "start_seconds": 0.825,
+        "end_seconds": 0.95
+      },
+      {
+        "word": "the",
+        "phonemes": "\u00f0\u0259",
+        "start_seconds": 0.95,
+        "end_seconds": 1.0875
+      },
+      {
+        "word": "World",
+        "phonemes": "w\u02c8\u025c\u0279ld",
+        "start_seconds": 1.0875,
+        "end_seconds": 1.4625
+      },
+      {
+        "word": "Cup",
+        "phonemes": "k\u02c8\u028cp",
+        "start_seconds": 1.4625,
+        "end_seconds": 1.7375
+      },
+      {
+        "word": "final",
+        "phonemes": "f\u02c8In\u1d4al",
+        "start_seconds": 1.7375,
+        "end_seconds": 2.5
+      },
+      {
+        "word": "are",
+        "phonemes": "\u0251\u0279",
+        "start_seconds": 2.5,
+        "end_seconds": 2.65
+      },
+      {
+        "word": "expected",
+        "phonemes": "\u026aksp\u02c8\u025bkt\u1d7bd",
+        "start_seconds": 2.65,
+        "end_seconds": 3.225
+      },
+      {
+        "word": "to",
+        "phonemes": "t\u0259",
+        "start_seconds": 3.225,
+        "end_seconds": 3.3125
+      },
+      {
+        "word": "be",
+        "phonemes": "bi",
+        "start_seconds": 3.3125,
+        "end_seconds": 3.4625
+      },
+      {
+        "word": "quite",
+        "phonemes": "kw\u02c8It",
+        "start_seconds": 3.4625,
+        "end_seconds": 3.8375
+      },
+      {
+        "word": "costly",
+        "phonemes": "k\u02c8\u0254stli",
+        "start_seconds": 3.8375,
+        "end_seconds": 4.925
+      },
+      {
+        "word": ".",
+        "phonemes": ".",
+        "start_seconds": 4.925,
+        "end_seconds": 5.125
+      }
+    ],
+    "edge_trim": {
+      "trimmed_leading_samples": 9600,
+      "trimmed_trailing_samples": 12720
+    }
+  }
+]

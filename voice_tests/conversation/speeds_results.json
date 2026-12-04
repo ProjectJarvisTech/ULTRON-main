@@ -1,0 +1,495 @@
+{
+  "phase": "speeds",
+  "live_network": false,
+  "physical_speaker": false,
+  "listening_review": "Not available in this tool session; WAVs require human audition.",
+  "source_texts": [
+    "World Cup",
+    "Tickets for the World Cup final are expected to be quite costly.",
+    "Artificial intelligence is changing the way we interact with technology.",
+    "The system is operating normally.",
+    "I will take care of that immediately."
+  ],
+  "results": {
+    "0.85_1": {
+      "phrases": [
+        "World Cup"
+      ],
+      "first_pcm_ms": 1847.424100007629,
+      "estimated_first_speech_ms": 1867.424100007629,
+      "estimated_playout_underflows_ms": [],
+      "audio": {
+        "seconds": 1.06,
+        "peak_dbfs": -5.162148169090845,
+        "leading_quiet_ms": 20.0,
+        "trailing_quiet_ms": 130.0,
+        "clipped_samples": 0
+      },
+      "stages": [
+        {
+          "text": "World Cup",
+          "synthesis_start": 0.1870411999989301,
+          "speed": 0.85,
+          "phonemes": [
+            "w\u02c8\u025c\u0279ld k\u02c8\u028cp"
+          ],
+          "synthesis_end": 1.638369899999816,
+          "dsp": [
+            {
+              "start": 1.6384554000105709,
+              "end": 1.8388515000115149
+            }
+          ]
+        }
+      ]
+    },
+    "0.85_2": {
+      "phrases": [
+        "Tickets for the World Cup final are expected to be quite costly."
+      ],
+      "first_pcm_ms": 4909.173099993495,
+      "estimated_first_speech_ms": 4929.173099993495,
+      "estimated_playout_underflows_ms": [],
+      "audio": {
+        "seconds": 4.535,
+        "peak_dbfs": -5.372136254167965,
+        "leading_quiet_ms": 20.0,
+        "trailing_quiet_ms": 110.0,
+        "clipped_samples": 0
+      },
+      "stages": [
+        {
+          "text": "Tickets for the World Cup final are expected to be quite costly.",
+          "synthesis_start": 0.0014701999898534268,
+          "speed": 0.85,
+          "phonemes": [
+            "t\u02c8\u026ak\u0259ts f\u0254\u0279 \u00f0\u0259 w\u02c8\u025c\u0279ld k\u02c8\u028cp f\u02c8In\u1d4al \u0251\u0279 \u026aksp\u02c8\u025bkt\u1d7bd t\u0259 bi kw\u02c8It k\u02c8\u0254stli."
+          ],
+          "synthesis_end": 4.439579500001855,
+          "dsp": [
+            {
+              "start": 4.439635799993994,
+              "end": 4.895782000006875
+            }
+          ]
+        }
+      ]
+    },
+    "0.85_3": {
+      "phrases": [
+        "Artificial intelligence is changing the way we interact with technology."
+      ],
+      "first_pcm_ms": 5485.8989999920595,
+      "estimated_first_speech_ms": 5505.8989999920595,
+      "estimated_playout_underflows_ms": [],
+      "audio": {
+        "seconds": 5.32,
+        "peak_dbfs": -4.5978525190388835,
+        "leading_quiet_ms": 20.0,
+        "trailing_quiet_ms": 160.0,
+        "clipped_samples": 0
+      },
+      "stages": [
+        {
+          "text": "Artificial intelligence is changing the way we interact with technology.",
+          "synthesis_start": 0.0011660000018309802,
+          "speed": 0.85,
+          "phonemes": [
+            "\u02cc\u0251\u0279T\u0259f\u02c8\u026a\u0283\u1d4al \u026ant\u02c8\u025bl\u0259\u02a4\u1d4ans \u026az \u02a7\u02c8An\u02a4\u026a\u014b \u00f0\u0259 w\u02c8A wi \u02cc\u026ant\u0259\u0279\u02c8\u00e6kt w\u026a\u00f0 t\u025bkn\u02c8\u0251l\u0259\u02a4i."
+          ],
+          "synthesis_end": 4.954580499994336,
+          "dsp": [
+            {
+              "start": 4.954644499986898,
+              "end": 5.47018790000584
+            }
+          ]
+        }
+      ]
+    },
+    "0.85_4": {
+      "phrases": [
+        "The system is operating normally."
+      ],
+      "first_pcm_ms": 2991.791700012982,
+      "estimated_first_speech_ms": 3021.791700012982,
+      "estimated_playout_underflows_ms": [],
+      "audio": {
+        "seconds": 2.46,
+        "peak_dbfs": -3.732032560970435,
+        "leading_quiet_ms": 30.0,
+        "trailing_quiet_ms": 190.0,
+        "clipped_samples": 0
+      },
+      "stages": [
+        {
+          "text": "The system is operating normally.",
+          "synthesis_start": 0.0011709000100381672,
+          "speed": 0.85,
+          "phonemes": [
+            "\u00f0\u0259 s\u02c8\u026ast\u0259m \u026az \u02c8\u0251p\u0259\u0279\u02ccAT\u026a\u014b n\u02c8\u0254\u0279m\u0259li."
+          ],
+          "synthesis_end": 2.686010500008706,
+          "dsp": [
+            {
+              "start": 2.6860546999960206,
+              "end": 2.9832020000030752
+            }
+          ]
+        }
+      ]
+    },
+    "0.85_5": {
+      "phrases": [
+        "I will take care of that immediately."
+      ],
+      "first_pcm_ms": 3213.659100001678,
+      "estimated_first_speech_ms": 3293.659100001678,
+      "estimated_playout_underflows_ms": [],
+      "audio": {
+        "seconds": 2.225,
+        "peak_dbfs": -2.9220835965009457,
+        "leading_quiet_ms": 80.0,
+        "trailing_quiet_ms": 100.0,
+        "clipped_samples": 0
+      },
+      "stages": [
+        {
+          "text": "I will take care of that immediately.",
+          "synthesis_start": 0.0012883000017609447,
+          "speed": 0.85,
+          "phonemes": [
+            "\u02ccI w\u026al t\u02c8Ak k\u02c8\u025b\u0279 \u028cv \u00f0\u02c8\u00e6t \u026am\u02c8idi\u0259tli."
+          ],
+          "synthesis_end": 2.9183513000025414,
+          "dsp": [
+            {
+              "start": 2.9184014000056777,
+              "end": 3.205918300023768
+            }
+          ]
+        }
+      ]
+    },
+    "0.90_1": {
+      "phrases": [
+        "World Cup"
+      ],
+      "first_pcm_ms": 1617.2140999988187,
+      "estimated_first_speech_ms": 1637.2140999988187,
+      "estimated_playout_underflows_ms": [],
+      "audio": {
+        "seconds": 0.99,
+        "peak_dbfs": -5.798677911236435,
+        "leading_quiet_ms": 20.0,
+        "trailing_quiet_ms": 120.0,
+        "clipped_samples": 0
+      },
+      "stages": [
+        {
+          "text": "World Cup",
+          "synthesis_start": 0.05058929999358952,
+          "speed": 0.9,
+          "phonemes": [
+            "w\u02c8\u025c\u0279ld k\u02c8\u028cp"
+          ],
+          "synthesis_end": 1.4334703000204172,
+          "dsp": [
+            {
+              "start": 1.4335170999984257,
+              "end": 1.6127145999926142
+            }
+          ]
+        }
+      ]
+    },
+    "0.90_2": {
+      "phrases": [
+        "Tickets for the World Cup final are expected to be quite costly."
+      ],
+      "first_pcm_ms": 5419.814699998824,
+      "estimated_first_speech_ms": 5439.814699998824,
+      "estimated_playout_underflows_ms": [],
+      "audio": {
+        "seconds": 4.295,
+        "peak_dbfs": -5.628782347450771,
+        "leading_quiet_ms": 20.0,
+        "trailing_quiet_ms": 110.0,
+        "clipped_samples": 0
+      },
+      "stages": [
+        {
+          "text": "Tickets for the World Cup final are expected to be quite costly.",
+          "synthesis_start": 0.0010833999840542674,
+          "speed": 0.9,
+          "phonemes": [
+            "t\u02c8\u026ak\u0259ts f\u0254\u0279 \u00f0\u0259 w\u02c8\u025c\u0279ld k\u02c8\u028cp f\u02c8In\u1d4al \u0251\u0279 \u026aksp\u02c8\u025bkt\u1d7bd t\u0259 bi kw\u02c8It k\u02c8\u0254stli."
+          ],
+          "synthesis_end": 4.9664753999968525,
+          "dsp": [
+            {
+              "start": 4.966517799999565,
+              "end": 5.406470999994781
+            }
+          ]
+        }
+      ]
+    },
+    "0.90_3": {
+      "phrases": [
+        "Artificial intelligence is changing the way we interact with technology."
+      ],
+      "first_pcm_ms": 5238.772199983941,
+      "estimated_first_speech_ms": 5258.772199983941,
+      "estimated_playout_underflows_ms": [],
+      "audio": {
+        "seconds": 5.095,
+        "peak_dbfs": -5.740991525134263,
+        "leading_quiet_ms": 20.0,
+        "trailing_quiet_ms": 150.0,
+        "clipped_samples": 0
+      },
+      "stages": [
+        {
+          "text": "Artificial intelligence is changing the way we interact with technology.",
+          "synthesis_start": 0.0015805999864824116,
+          "speed": 0.9,
+          "phonemes": [
+            "\u02cc\u0251\u0279T\u0259f\u02c8\u026a\u0283\u1d4al \u026ant\u02c8\u025bl\u0259\u02a4\u1d4ans \u026az \u02a7\u02c8An\u02a4\u026a\u014b \u00f0\u0259 w\u02c8A wi \u02cc\u026ant\u0259\u0279\u02c8\u00e6kt w\u026a\u00f0 t\u025bkn\u02c8\u0251l\u0259\u02a4i."
+          ],
+          "synthesis_end": 4.725738999986788,
+          "dsp": [
+            {
+              "start": 4.725782299996354,
+              "end": 5.223902300000191
+            }
+          ]
+        }
+      ]
+    },
+    "0.90_4": {
+      "phrases": [
+        "The system is operating normally."
+      ],
+      "first_pcm_ms": 2950.5971999897156,
+      "estimated_first_speech_ms": 2980.5971999897156,
+      "estimated_playout_underflows_ms": [],
+      "audio": {
+        "seconds": 2.34,
+        "peak_dbfs": -3.9297941286435565,
+        "leading_quiet_ms": 30.0,
+        "trailing_quiet_ms": 140.0,
+        "clipped_samples": 0
+      },
+      "stages": [
+        {
+          "text": "The system is operating normally.",
+          "synthesis_start": 0.001426299975719303,
+          "speed": 0.9,
+          "phonemes": [
+            "\u00f0\u0259 s\u02c8\u026ast\u0259m \u026az \u02c8\u0251p\u0259\u0279\u02ccAT\u026a\u014b n\u02c8\u0254\u0279m\u0259li."
+          ],
+          "synthesis_end": 2.652108299982501,
+          "dsp": [
+            {
+              "start": 2.652150999987498,
+              "end": 2.9421622999943793
+            }
+          ]
+        }
+      ]
+    },
+    "0.90_5": {
+      "phrases": [
+        "I will take care of that immediately."
+      ],
+      "first_pcm_ms": 2705.0289000035264,
+      "estimated_first_speech_ms": 2765.0289000035264,
+      "estimated_playout_underflows_ms": [],
+      "audio": {
+        "seconds": 2.05,
+        "peak_dbfs": -5.445260216564925,
+        "leading_quiet_ms": 60.0,
+        "trailing_quiet_ms": 110.0,
+        "clipped_samples": 0
+      },
+      "stages": [
+        {
+          "text": "I will take care of that immediately.",
+          "synthesis_start": 0.0010830000101123005,
+          "speed": 0.9,
+          "phonemes": [
+            "\u02ccI w\u026al t\u02c8Ak k\u02c8\u025b\u0279 \u028cv \u00f0\u02c8\u00e6t \u026am\u02c8idi\u0259tli."
+          ],
+          "synthesis_end": 2.417629300005501,
+          "dsp": [
+            {
+              "start": 2.4176781999995,
+              "end": 2.6973707000142895
+            }
+          ]
+        }
+      ]
+    },
+    "0.95_1": {
+      "phrases": [
+        "World Cup"
+      ],
+      "first_pcm_ms": 1709.4538000237662,
+      "estimated_first_speech_ms": 1729.4538000237662,
+      "estimated_playout_underflows_ms": [],
+      "audio": {
+        "seconds": 1.0,
+        "peak_dbfs": -4.905207845110734,
+        "leading_quiet_ms": 20.0,
+        "trailing_quiet_ms": 140.0,
+        "clipped_samples": 0
+      },
+      "stages": [
+        {
+          "text": "World Cup",
+          "synthesis_start": 0.051818200008710846,
+          "speed": 0.95,
+          "phonemes": [
+            "w\u02c8\u025c\u0279ld k\u02c8\u028cp"
+          ],
+          "synthesis_end": 1.527111600007629,
+          "dsp": [
+            {
+              "start": 1.5271611000061966,
+              "end": 1.7049674000008963
+            }
+          ]
+        }
+      ]
+    },
+    "0.95_2": {
+      "phrases": [
+        "Tickets for the World Cup final are expected to be quite costly."
+      ],
+      "first_pcm_ms": 4567.153899988625,
+      "estimated_first_speech_ms": 4587.153899988625,
+      "estimated_playout_underflows_ms": [],
+      "audio": {
+        "seconds": 4.17,
+        "peak_dbfs": -4.839250505250684,
+        "leading_quiet_ms": 20.0,
+        "trailing_quiet_ms": 100.0,
+        "clipped_samples": 0
+      },
+      "stages": [
+        {
+          "text": "Tickets for the World Cup final are expected to be quite costly.",
+          "synthesis_start": 0.0011713000130839646,
+          "speed": 0.95,
+          "phonemes": [
+            "t\u02c8\u026ak\u0259ts f\u0254\u0279 \u00f0\u0259 w\u02c8\u025c\u0279ld k\u02c8\u028cp f\u02c8In\u1d4al \u0251\u0279 \u026aksp\u02c8\u025bkt\u1d7bd t\u0259 bi kw\u02c8It k\u02c8\u0254stli."
+          ],
+          "synthesis_end": 4.099120700004278,
+          "dsp": [
+            {
+              "start": 4.0991742000041995,
+              "end": 4.550973800010979
+            }
+          ]
+        }
+      ]
+    },
+    "0.95_3": {
+      "phrases": [
+        "Artificial intelligence is changing the way we interact with technology."
+      ],
+      "first_pcm_ms": 5282.363999984227,
+      "estimated_first_speech_ms": 5302.363999984227,
+      "estimated_playout_underflows_ms": [],
+      "audio": {
+        "seconds": 4.78,
+        "peak_dbfs": -3.7802331632797905,
+        "leading_quiet_ms": 20.0,
+        "trailing_quiet_ms": 110.0,
+        "clipped_samples": 0
+      },
+      "stages": [
+        {
+          "text": "Artificial intelligence is changing the way we interact with technology.",
+          "synthesis_start": 0.0014152999792713672,
+          "speed": 0.95,
+          "phonemes": [
+            "\u02cc\u0251\u0279T\u0259f\u02c8\u026a\u0283\u1d4al \u026ant\u02c8\u025bl\u0259\u02a4\u1d4ans \u026az \u02a7\u02c8An\u02a4\u026a\u014b \u00f0\u0259 w\u02c8A wi \u02cc\u026ant\u0259\u0279\u02c8\u00e6kt w\u026a\u00f0 t\u025bkn\u02c8\u0251l\u0259\u02a4i."
+          ],
+          "synthesis_end": 4.780559899983928,
+          "dsp": [
+            {
+              "start": 4.7806161000044085,
+              "end": 5.267395899980329
+            }
+          ]
+        }
+      ]
+    },
+    "0.95_4": {
+      "phrases": [
+        "The system is operating normally."
+      ],
+      "first_pcm_ms": 2943.1218999961857,
+      "estimated_first_speech_ms": 2963.1218999961857,
+      "estimated_playout_underflows_ms": [],
+      "audio": {
+        "seconds": 2.245,
+        "peak_dbfs": -4.556098750043417,
+        "leading_quiet_ms": 20.0,
+        "trailing_quiet_ms": 200.0,
+        "clipped_samples": 0
+      },
+      "stages": [
+        {
+          "text": "The system is operating normally.",
+          "synthesis_start": 0.0014395999896805733,
+          "speed": 0.95,
+          "phonemes": [
+            "\u00f0\u0259 s\u02c8\u026ast\u0259m \u026az \u02c8\u0251p\u0259\u0279\u02ccAT\u026a\u014b n\u02c8\u0254\u0279m\u0259li."
+          ],
+          "synthesis_end": 2.65124839998316,
+          "dsp": [
+            {
+              "start": 2.6512938999803737,
+              "end": 2.9348788000061177
+            }
+          ]
+        }
+      ]
+    },
+    "0.95_5": {
+      "phrases": [
+        "I will take care of that immediately."
+      ],
+      "first_pcm_ms": 2782.2927000233904,
+      "estimated_first_speech_ms": 2852.2927000233904,
+      "estimated_playout_underflows_ms": [],
+      "audio": {
+        "seconds": 1.95,
+        "peak_dbfs": -3.766726369894988,
+        "leading_quiet_ms": 70.0,
+        "trailing_quiet_ms": 130.0,
+        "clipped_samples": 0
+      },
+      "stages": [
+        {
+          "text": "I will take care of that immediately.",
+          "synthesis_start": 0.0012107000220566988,
+          "speed": 0.95,
+          "phonemes": [
+            "\u02ccI w\u026al t\u02c8Ak k\u02c8\u025b\u0279 \u028cv \u00f0\u02c8\u00e6t \u026am\u02c8idi\u0259tli."
+          ],
+          "synthesis_end": 2.5085698000038974,
+          "dsp": [
+            {
+              "start": 2.508626599999843,
+              "end": 2.7747747000248637
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

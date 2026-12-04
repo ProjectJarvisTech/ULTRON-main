@@ -1,0 +1,143 @@
+{
+  "text": "The system is operating normally.",
+  "voice": "am_michael",
+  "speed": 0.9,
+  "real_uncached_inference": true,
+  "thread_count": 4,
+  "variants": [
+    {
+      "mkldnn": true,
+      "flush_denormal": false,
+      "seconds": 3.0227653000038117,
+      "samples": 76800,
+      "max_difference_vs_first": 0.0,
+      "rmse_vs_first": 0.0
+    },
+    {
+      "mkldnn": true,
+      "flush_denormal": true,
+      "seconds": 3.2714817999803927,
+      "samples": 76800,
+      "max_difference_vs_first": 0.0,
+      "rmse_vs_first": 0.0
+    },
+    {
+      "mkldnn": false,
+      "flush_denormal": false,
+      "seconds": 4.397853100002976,
+      "samples": 76800,
+      "max_difference_vs_first": 0.00978747010231018,
+      "rmse_vs_first": 0.00029411065042950213
+    },
+    {
+      "mkldnn": false,
+      "flush_denormal": true,
+      "seconds": 4.373121699987678,
+      "samples": 76800,
+      "max_difference_vs_first": 0.00978747010231018,
+      "rmse_vs_first": 0.00029411065042950213
+    }
+  ],
+  "operators": [
+    {
+      "name": "aten::mkldnn_convolution",
+      "self_cpu_ms": 2074.8639,
+      "calls": 83
+    },
+    {
+      "name": "aten::add",
+      "self_cpu_ms": 156.2797000000009,
+      "calls": 437
+    },
+    {
+      "name": "aten::mul",
+      "self_cpu_ms": 155.80560000000042,
+      "calls": 290
+    },
+    {
+      "name": "aten::native_batch_norm",
+      "self_cpu_ms": 126.12120000000124,
+      "calls": 70
+    },
+    {
+      "name": "aten::addmm",
+      "self_cpu_ms": 96.6512999999989,
+      "calls": 149
+    },
+    {
+      "name": "aten::sin",
+      "self_cpu_ms": 74.60760000000015,
+      "calls": 50
+    },
+    {
+      "name": "aten::_convolution",
+      "self_cpu_ms": 64.5734999999998,
+      "calls": 93
+    },
+    {
+      "name": "aten::_weight_norm_interface",
+      "self_cpu_ms": 53.66690000000139,
+      "calls": 89
+    },
+    {
+      "name": "aten::mkldnn_rnn_layer",
+      "self_cpu_ms": 46.84779999999987,
+      "calls": 12
+    },
+    {
+      "name": "aten::pow",
+      "self_cpu_ms": 42.76149999999904,
+      "calls": 61
+    },
+    {
+      "name": "aten::normal_",
+      "self_cpu_ms": 35.833,
+      "calls": 2
+    },
+    {
+      "name": "aten::leaky_relu",
+      "self_cpu_ms": 8.329300000000018,
+      "calls": 28
+    },
+    {
+      "name": "aten::empty",
+      "self_cpu_ms": 7.726699999994742,
+      "calls": 1404
+    },
+    {
+      "name": "aten::copy_",
+      "self_cpu_ms": 6.52550000000006,
+      "calls": 531
+    },
+    {
+      "name": "aten::repeat",
+      "self_cpu_ms": 5.492799999998213,
+      "calls": 140
+    },
+    {
+      "name": "aten::upsample_linear1d",
+      "self_cpu_ms": 4.559599999999919,
+      "calls": 2
+    },
+    {
+      "name": "aten::reflection_pad1d",
+      "self_cpu_ms": 4.199899999999907,
+      "calls": 2
+    },
+    {
+      "name": "aten::add_",
+      "self_cpu_ms": 3.6026999999996043,
+      "calls": 5
+    },
+    {
+      "name": "aten::as_strided",
+      "self_cpu_ms": 3.449500000004484,
+      "calls": 2124
+    },
+    {
+      "name": "aten::_scaled_dot_product_flash_attention_for_cpu",
+      "self_cpu_ms": 3.4258999999998703,
+      "calls": 12
+    }
+  ]
+}

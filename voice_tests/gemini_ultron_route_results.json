@@ -1,0 +1,27 @@
+{
+  "test": "Replayed Live SDK transcript -> real cached Kokoro -> real ULTRON DSP -> playback PCM",
+  "live_network_connection": false,
+  "physical_playback": false,
+  "text": "Systems online. I am speaking through the Ultron voice processor.",
+  "kokoro_calls": [
+    {
+      "text": "Systems online.",
+      "voice": "am_michael",
+      "speed": 0.92
+    },
+    {
+      "text": "I am speaking through the Ultron voice processor.",
+      "voice": "am_michael",
+      "speed": 0.92
+    }
+  ],
+  "dsp_enabled": true,
+  "output_matches_independent_dsp": true,
+  "native_audio_suppressed": true,
+  "wav": "gemini_ultron_routed.wav",
+  "rate": 24000,
+  "format": "int16 mono",
+  "seconds": 6.075,
+  "peak_dbfs": -12.028220588907406,
+  "clipped_samples": 0
+}

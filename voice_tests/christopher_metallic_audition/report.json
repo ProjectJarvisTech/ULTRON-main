@@ -1,0 +1,86 @@
+{
+  "text": "Good morning, sir. I'll fetch the latest news for you.",
+  "source": "bundled Microsoft Christopher Neural morning-news.mp3",
+  "network_used": false,
+  "settings_changed": false,
+  "sample_rate": 24000,
+  "deep_vocal": {
+    "filename": "christopher_original.wav",
+    "profile": {
+      "label": "Deep-Vocal Christopher",
+      "playback_speed": 1.0,
+      "dsp": null
+    },
+    "duration_seconds": 4.32,
+    "peak_dbfs": -0.9155032481583973,
+    "rms_dbfs": -17.42337215040517,
+    "clipped_samples": 0,
+    "render_seconds": 0.0440193000013096,
+    "pcm_sha256": "ffa4adafd2535fd5458462147f2456e5285f5e2b9534c20d36086ac7f6e31685"
+  },
+  "deep_vocal_metallic": {
+    "filename": "christopher_metallic_05x.wav",
+    "profile": {
+      "label": "Deep-Vocal Christopher (Metallic 0.5x)",
+      "playback_speed": 0.5,
+      "dsp": {
+        "pitch_semitones": -5.0,
+        "preserve_formants": true,
+        "low_shelf": [
+          90.0,
+          3.0
+        ],
+        "peaks": [
+          [
+            180.0,
+            2.0,
+            1.0
+          ],
+          [
+            350.0,
+            -3.0,
+            1.0
+          ],
+          [
+            2500.0,
+            -2.0,
+            1.0
+          ]
+        ],
+        "high_shelf": [
+          8000.0,
+          -4.0
+        ],
+        "threshold_db": -18.0,
+        "ratio": 4.0,
+        "attack_ms": 5.0,
+        "release_ms": 120.0,
+        "makeup_db": 3.0,
+        "growl_semitones": -12.0,
+        "growl_low_shelf": [
+          100.0,
+          4.0
+        ],
+        "growl_high_shelf": [
+          1500.0,
+          -8.0
+        ],
+        "growl_drive_db": 12.0,
+        "growl_mix": 0.18,
+        "saturation_drive_db": 8.0,
+        "saturation_mix": 0.11,
+        "room_size": 0.25,
+        "damping": 0.5,
+        "reverb_wet": 0.1,
+        "reverb_dry": 0.9,
+        "ceiling_db": -1.0
+      }
+    },
+    "duration_seconds": 8.64,
+    "peak_dbfs": -4.079855331573749,
+    "rms_dbfs": -18.443015915279513,
+    "clipped_samples": 0,
+    "render_seconds": 3.2167001999987406,
+    "pcm_sha256": "29ae1cf9ab175825216172bc40f16d47eed278aa2aca32c71b0951d1702af790"
+  }
+}

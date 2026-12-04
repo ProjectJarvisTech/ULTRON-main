@@ -1,0 +1,31 @@
+{
+  "status": "Recovered original chain and saved WAV compared; see comparison.json",
+  "source_project": "C:\\Users\\PJT\\Desktop\\WORK\\Mark-X.1-main",
+  "voice": "am_michael",
+  "speed": 0.75,
+  "rate": 24000,
+  "files": [
+    {
+      "source": "C:\\Users\\PJT\\Desktop\\WORK\\Mark-X.1-main\\ultron_voice.py",
+      "snapshot": "voice_tests\\recovered\\ultron_voice_original.py",
+      "sha256": "8e5f1e1fceeb317639825e41163cef2a45c7098d11d2240cfa0e43b74f329aef"
+    },
+    {
+      "source": "C:\\Users\\PJT\\Desktop\\WORK\\Mark-X.1-main\\test_ultron_am_michael.wav",
+      "snapshot": "voice_tests\\recovered\\historical_reference.wav",
+      "sha256": "2ac0a64e0119b7efbf5b6098452d65db5f9861820901f57ff5078a3b5f91489b"
+    },
+    {
+      "source": "C:\\Users\\PJT\\Desktop\\WORK\\Mark-X.1-main\\test_ultron.py",
+      "snapshot": "voice_tests\\recovered\\original_test_script.txt",
+      "sha256": "56e086e0ef94f787219960fdbd6cc21cfc4fbf5713ff0479186d3560737dee9c"
+    }
+  ],
+  "reference_format": {
+    "rate": 24000,
+    "channels": 1,
+    "seconds": 6.975,
+    "sample_width": 2
+  },
+  "comparison": "comparison.json"
+}

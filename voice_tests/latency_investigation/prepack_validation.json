@@ -1,0 +1,28 @@
+{
+  "text": "The system is operating normally.",
+  "before_seconds": 2.5473351000109687,
+  "prepack_setup_seconds": 0.49314740000409074,
+  "after_first_seconds": 2.568565399997169,
+  "after_warm_seconds": 3.198646299977554,
+  "converted_convolutions": 88,
+  "same_sample_count": true,
+  "max_raw_difference": 2.466142177581787e-06,
+  "rmse_raw": 1.1678433509132446e-07,
+  "close_at_1e_5": true,
+  "dsp_max_difference": 0.15399080514907837,
+  "dsp_rmse": 0.013110209256410599,
+  "alternating_seconds": [
+    {
+      "packed": 2.55283369999961,
+      "native": 2.4827380000206176
+    },
+    {
+      "native": 2.4910155000106897,
+      "packed": 2.463147399976151
+    },
+    {
+      "packed": 2.5899541999970097,
+      "native": 2.69799200000125
+    }
+  ]
+}

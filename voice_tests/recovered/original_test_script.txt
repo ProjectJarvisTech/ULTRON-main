@@ -1,0 +1,15 @@
+from kokoro import KPipeline
+import soundfile as sf
+from ultron_voice import apply_ultron_processing
+
+pipeline = KPipeline(lang_code='a')
+text = "Hey. My name is Ultron. And I am the security system for your house."
+
+voices_to_try = ["am_onyx", "am_fenrir", "am_michael", "am_puck"]
+
+for voice in voices_to_try:
+    for graphemes, phonemes, audio in pipeline(text, voice=voice, speed=0.75):
+        processed = apply_ultron_processing(audio)
+        filename = f"test_ultron_{voice}.wav"
+        sf.write(filename, processed, 24000)
+        print(f"Saved {filename}")

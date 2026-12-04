@@ -1,0 +1,20 @@
+[
+  {
+    "threads": 1,
+    "synthesis_seconds": 5.907753600011347,
+    "dsp_seconds": 0.2701191999949515,
+    "audio_seconds": 2.825
+  },
+  {
+    "threads": 2,
+    "synthesis_seconds": 3.2998658000142314,
+    "dsp_seconds": 0.2579083000018727,
+    "audio_seconds": 2.825
+  },
+  {
+    "threads": 4,
+    "synthesis_seconds": 2.249002399999881,
+    "dsp_seconds": 0.2626784000021871,
+    "audio_seconds": 2.825
+  }
+]

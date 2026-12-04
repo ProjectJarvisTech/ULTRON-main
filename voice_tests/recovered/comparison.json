@@ -1,0 +1,69 @@
+{
+  "status": "Recovered implementation reproduced exactly on identical newly generated Kokoro input; saved historical reference compared below",
+  "source_manifest": "manifest.json",
+  "text": "Hey. My name is Ultron. And I am the security system for your house.",
+  "voice": "am_michael",
+  "speed": 0.75,
+  "rate": 24000,
+  "pitch": {
+    "semitones": -5.0,
+    "preserve_formants": false
+  },
+  "growl": {
+    "enabled": true,
+    "semitones": -12.0,
+    "mix": 0.18,
+    "low_shelf_hz": 100.0,
+    "low_shelf_db": 4.0,
+    "high_shelf_hz": 1500.0,
+    "high_shelf_db": -8.0,
+    "drive_db": 12.0
+  },
+  "current_vs_recovered_source_same_input": {
+    "samples_a": 167400,
+    "samples_b": 167400,
+    "same_length": true,
+    "max_absolute_difference_over_shared_length": 0.0,
+    "rmse_over_shared_length": 0.0,
+    "correlation_over_shared_length": 0.9999999999999999
+  },
+  "saved_reference_vs_regenerated_last_chunk": {
+    "samples_a": 167400,
+    "samples_b": 167400,
+    "same_length": true,
+    "max_absolute_difference_over_shared_length": 0.787353515625,
+    "rmse_over_shared_length": 0.08656414598226547,
+    "correlation_over_shared_length": 0.47673455222183136,
+    "mean_log_spectrum_correlation": 0.9994130880209958
+  },
+  "actual_provider_pcm_matches_recovered_source": true,
+  "synthesis_seconds": 5.258459300006507,
+  "segments": [
+    {
+      "audio_seconds": 6.975,
+      "original_dsp_seconds": 0.5668718999950215,
+      "current_dsp_seconds": 0.5552052999846637
+    }
+  ],
+  "dsp_realtime_factor": 0.0795993261626758,
+  "clipped_samples": 0,
+  "latency": {
+    "phrase": "Systems online.",
+    "live_network": false,
+    "model_already_loaded": true,
+    "persistent_worker_warmup_seconds": 1.4227803999965545,
+    "first_text_at": 183460.0370887,
+    "first_pcm_at": 183463.8246157,
+    "pcm_before_live_turn_end": true,
+    "live_turn_end_at": 183463.8246587,
+    "text_to_first_pcm_ms": 3787.5270000076853,
+    "max_event_loop_lag_ms": 21.437300000106912
+  },
+  "notes": [
+    "No subjective listening or live microphone/network session performed",
+    "Saved-reference waveform can differ across Kokoro/PyTorch/Rubber Band builds and stochastic inference",
+    "Original PitchShift does not expose formant locking; exact historical default retains that behavior",
+    "formants_preserved_variant.wav explicitly changes the pitch engine mode and is not the exact historical reference",
+    "Current provider processes each already-generated native Kokoro segment, then slices PCM; no added whole-response audio buffer"
+  ]
+}

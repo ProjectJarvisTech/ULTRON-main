@@ -1,0 +1,181 @@
+{
+  "comparisons": {
+    "short": {
+      "before_first_pcm_ms": 3575.2517999790143,
+      "after_first_pcm_ms": 3274.241400009487,
+      "before_estimated_first_speech_ms": 4035.2517999790143,
+      "after_estimated_first_speech_ms": 3304.241400009487,
+      "before_phrase_count": 1,
+      "after_phrase_count": 1,
+      "after_cache_used": false,
+      "before_internal_quiet_intervals": [],
+      "after_internal_quiet_intervals": [],
+      "before_estimated_completion_ms": 7550.251799979014,
+      "after_estimated_completion_ms": 5654.241400009487
+    },
+    "world_cup": {
+      "before_first_pcm_ms": 2546.5328999853227,
+      "after_first_pcm_ms": 5395.195299992338,
+      "before_estimated_first_speech_ms": 2966.5328999853227,
+      "after_estimated_first_speech_ms": 5415.195299992338,
+      "before_phrase_count": 3,
+      "after_phrase_count": 1,
+      "after_cache_used": false,
+      "before_internal_quiet_intervals": [
+        {
+          "start_seconds": 1.99,
+          "duration_ms": 1070
+        },
+        {
+          "start_seconds": 5.61,
+          "duration_ms": 1100
+        }
+      ],
+      "after_internal_quiet_intervals": [
+        {
+          "start_seconds": 1.81,
+          "duration_ms": 350
+        }
+      ],
+      "before_estimated_completion_ms": 11995.246999984383,
+      "after_estimated_completion_ms": 9685.195299992338
+    },
+    "multiple": {
+      "before_first_pcm_ms": 3504.4814000139013,
+      "after_first_pcm_ms": 20.66369997919537,
+      "before_estimated_first_speech_ms": 3964.4814000139013,
+      "after_estimated_first_speech_ms": 50.66369997919537,
+      "before_phrase_count": 2,
+      "after_phrase_count": 2,
+      "after_cache_used": true,
+      "before_internal_quiet_intervals": [
+        {
+          "start_seconds": 3.25,
+          "duration_ms": 1190
+        }
+      ],
+      "after_internal_quiet_intervals": [
+        {
+          "start_seconds": 2.18,
+          "duration_ms": 260
+        }
+      ],
+      "before_estimated_completion_ms": 11204.481400013901,
+      "after_estimated_completion_ms": 5063.049999984214
+    },
+    "long": {
+      "before_first_pcm_ms": 6204.225800000131,
+      "after_first_pcm_ms": 5620.282699994277,
+      "before_estimated_first_speech_ms": 6644.225800000131,
+      "after_estimated_first_speech_ms": 5640.282699994277,
+      "before_phrase_count": 5,
+      "after_phrase_count": 5,
+      "after_cache_used": false,
+      "before_internal_quiet_intervals": [
+        {
+          "start_seconds": 2.45,
+          "duration_ms": 430
+        },
+        {
+          "start_seconds": 6.61,
+          "duration_ms": 1230
+        },
+        {
+          "start_seconds": 10.85,
+          "duration_ms": 1150
+        },
+        {
+          "start_seconds": 14.61,
+          "duration_ms": 220
+        },
+        {
+          "start_seconds": 16.16,
+          "duration_ms": 1230
+        },
+        {
+          "start_seconds": 20.11,
+          "duration_ms": 1180
+        }
+      ],
+      "after_internal_quiet_intervals": [
+        {
+          "start_seconds": 1.55,
+          "duration_ms": 360
+        },
+        {
+          "start_seconds": 13.05,
+          "duration_ms": 200
+        }
+      ],
+      "before_estimated_completion_ms": 31204.22580000013,
+      "after_estimated_completion_ms": 21476.98979997295
+    }
+  },
+  "selected_speed": 0.9,
+  "selection": "User selected 0.90 after speed auditions were made available",
+  "pronunciation": [
+    {
+      "text": "World Cup",
+      "phrases": [
+        "World Cup"
+      ],
+      "phonemes": [
+        "w\u02c8\u025c\u0279ld k\u02c8\u028cp"
+      ],
+      "one_synthesis_phrase": true,
+      "phonemes_nonempty": true,
+      "clipped_samples": 0
+    },
+    {
+      "text": "Tickets for the World Cup final are expected to be quite costly.",
+      "phrases": [
+        "Tickets for the World Cup final are expected to be quite costly."
+      ],
+      "phonemes": [
+        "t\u02c8\u026ak\u0259ts f\u0254\u0279 \u00f0\u0259 w\u02c8\u025c\u0279ld k\u02c8\u028cp f\u02c8In\u1d4al \u0251\u0279 \u026aksp\u02c8\u025bkt\u1d7bd t\u0259 bi kw\u02c8It k\u02c8\u0254stli."
+      ],
+      "one_synthesis_phrase": true,
+      "phonemes_nonempty": true,
+      "clipped_samples": 0
+    },
+    {
+      "text": "Artificial intelligence is changing the way we interact with technology.",
+      "phrases": [
+        "Artificial intelligence is changing the way we interact with technology."
+      ],
+      "phonemes": [
+        "\u02cc\u0251\u0279T\u0259f\u02c8\u026a\u0283\u1d4al \u026ant\u02c8\u025bl\u0259\u02a4\u1d4ans \u026az \u02a7\u02c8An\u02a4\u026a\u014b \u00f0\u0259 w\u02c8A wi \u02cc\u026ant\u0259\u0279\u02c8\u00e6kt w\u026a\u00f0 t\u025bkn\u02c8\u0251l\u0259\u02a4i."
+      ],
+      "one_synthesis_phrase": true,
+      "phonemes_nonempty": true,
+      "clipped_samples": 0
+    },
+    {
+      "text": "The system is operating normally.",
+      "phrases": [
+        "The system is operating normally."
+      ],
+      "phonemes": [
+        "\u00f0\u0259 s\u02c8\u026ast\u0259m \u026az \u02c8\u0251p\u0259\u0279\u02ccAT\u026a\u014b n\u02c8\u0254\u0279m\u0259li."
+      ],
+      "one_synthesis_phrase": true,
+      "phonemes_nonempty": true,
+      "clipped_samples": 0
+    },
+    {
+      "text": "I will take care of that immediately.",
+      "phrases": [
+        "I will take care of that immediately."
+      ],
+      "phonemes": [
+        "\u02ccI w\u026al t\u02c8Ak k\u02c8\u025b\u0279 \u028cv \u00f0\u02c8\u00e6t \u026am\u02c8idi\u0259tli."
+      ],
+      "one_synthesis_phrase": true,
+      "phonemes_nonempty": true,
+      "clipped_samples": 0
+    }
+  ],
+  "physical_audibility_measured": false,
+  "listening_by_assistant": false,
+  "rapid_repeat_first_pcm_ms": 22.175499994773418
+}

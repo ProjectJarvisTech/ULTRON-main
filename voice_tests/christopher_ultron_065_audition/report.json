@@ -1,0 +1,235 @@
+{
+  "text": "Good morning, sir. I'll fetch the latest news for you.",
+  "source": "bundled Microsoft Christopher Neural morning-news.mp3",
+  "source_sha256": "0096661b9c98cf2b5656def529b419926bcb3d5ec96296d9566d13c5dfc50747",
+  "network_used": false,
+  "settings_changed": false,
+  "sample_rate": 24000,
+  "limitations": [
+    "No human listening or live microphone/session test performed.",
+    "Band energy measures tonal balance, not perceived intelligibility or character.",
+    "One bundled greeting; extended pronunciation needs listening review."
+  ],
+  "original_unchanged": {
+    "pcm_sha256": "ffa4adafd2535fd5458462147f2456e5285f5e2b9534c20d36086ac7f6e31685",
+    "matches_decode_and_warp": true,
+    "matches_archived_wav": true
+  },
+  "baseline_matches_archived_wav": true,
+  "current_05x": {
+    "filename": "01_christopher_current_05x.wav",
+    "profile": {
+      "label": "Deep-Vocal Christopher (Metallic 0.5x)",
+      "playback_speed": 0.5,
+      "dsp": {
+        "pitch_semitones": -5.0,
+        "preserve_formants": true,
+        "low_shelf": [
+          90.0,
+          3.0
+        ],
+        "peaks": [
+          [
+            180.0,
+            2.0,
+            1.0
+          ],
+          [
+            350.0,
+            -3.0,
+            1.0
+          ],
+          [
+            2500.0,
+            -2.0,
+            1.0
+          ]
+        ],
+        "high_shelf": [
+          8000.0,
+          -4.0
+        ],
+        "threshold_db": -18.0,
+        "ratio": 4.0,
+        "attack_ms": 5.0,
+        "release_ms": 120.0,
+        "makeup_db": 3.0,
+        "growl_semitones": -12.0,
+        "growl_low_shelf": [
+          100.0,
+          4.0
+        ],
+        "growl_high_shelf": [
+          1500.0,
+          -8.0
+        ],
+        "growl_drive_db": 12.0,
+        "growl_mix": 0.18,
+        "saturation_drive_db": 8.0,
+        "saturation_mix": 0.11,
+        "room_size": 0.25,
+        "damping": 0.5,
+        "reverb_wet": 0.1,
+        "reverb_dry": 0.9,
+        "ceiling_db": -1.0
+      }
+    },
+    "duration_seconds": 8.64,
+    "words_per_minute": 69.44444444444444,
+    "peak_dbfs": -4.079855331573749,
+    "rms_dbfs": -18.443015915279513,
+    "clipped_samples": 0,
+    "band_energy_percent": {
+      "sub_40_90_hz": 17.736937044062955,
+      "bass_40_180_hz": 57.76038820114479,
+      "low_mid_180_500_hz": 23.208503622645456,
+      "presence_1_5_khz": 5.042712706047019
+    },
+    "render_seconds": 2.342617300000711,
+    "pcm_sha256": "29ae1cf9ab175825216172bc40f16d47eed278aa2aca32c71b0951d1702af790"
+  },
+  "speed_only_065x": {
+    "filename": "02_christopher_speed_only_065x.wav",
+    "profile": {
+      "label": "Christopher 0.65x (historical DSP)",
+      "playback_speed": 0.65,
+      "dsp": {
+        "pitch_semitones": -5.0,
+        "preserve_formants": true,
+        "low_shelf": [
+          90.0,
+          3.0
+        ],
+        "peaks": [
+          [
+            180.0,
+            2.0,
+            1.0
+          ],
+          [
+            350.0,
+            -3.0,
+            1.0
+          ],
+          [
+            2500.0,
+            -2.0,
+            1.0
+          ]
+        ],
+        "high_shelf": [
+          8000.0,
+          -4.0
+        ],
+        "threshold_db": -18.0,
+        "ratio": 4.0,
+        "attack_ms": 5.0,
+        "release_ms": 120.0,
+        "makeup_db": 3.0,
+        "growl_semitones": -12.0,
+        "growl_low_shelf": [
+          100.0,
+          4.0
+        ],
+        "growl_high_shelf": [
+          1500.0,
+          -8.0
+        ],
+        "growl_drive_db": 12.0,
+        "growl_mix": 0.18,
+        "saturation_drive_db": 8.0,
+        "saturation_mix": 0.11,
+        "room_size": 0.25,
+        "damping": 0.5,
+        "reverb_wet": 0.1,
+        "reverb_dry": 0.9,
+        "ceiling_db": -1.0
+      }
+    },
+    "duration_seconds": 6.646166666666667,
+    "words_per_minute": 90.27760363116583,
+    "peak_dbfs": -2.9820340298399923,
+    "rms_dbfs": -18.643745678142672,
+    "clipped_samples": 0,
+    "band_energy_percent": {
+      "sub_40_90_hz": 18.065256752704798,
+      "bass_40_180_hz": 54.67688949382222,
+      "low_mid_180_500_hz": 25.627712165276765,
+      "presence_1_5_khz": 5.504450031758561
+    },
+    "render_seconds": 2.2975872999995772,
+    "pcm_sha256": "201e2736ddaa52a8dcf47133b915016b8b4534dafd56f0474574b36d513eac68"
+  },
+  "ultron_065x": {
+    "filename": "03_christopher_ultron_065x.wav",
+    "profile": {
+      "label": "Deep-Vocal Christopher (ULTRON 0.65x)",
+      "playback_speed": 0.65,
+      "dsp": {
+        "pitch_semitones": -6.0,
+        "preserve_formants": true,
+        "low_shelf": [
+          85.0,
+          5.0
+        ],
+        "peaks": [
+          [
+            155.0,
+            2.5,
+            1.0
+          ],
+          [
+            350.0,
+            -4.0,
+            1.0
+          ],
+          [
+            2500.0,
+            -1.5,
+            1.0
+          ]
+        ],
+        "high_shelf": [
+          6500.0,
+          -5.0
+        ],
+        "threshold_db": -18.0,
+        "ratio": 4.0,
+        "attack_ms": 5.0,
+        "release_ms": 120.0,
+        "makeup_db": 3.0,
+        "growl_semitones": -12.0,
+        "growl_low_shelf": [
+          100.0,
+          4.0
+        ],
+        "growl_high_shelf": [
+          1500.0,
+          -8.0
+        ],
+        "growl_drive_db": 12.0,
+        "growl_mix": 0.24,
+        "saturation_drive_db": 9.5,
+        "saturation_mix": 0.14,
+        "room_size": 0.29,
+        "damping": 0.58,
+        "reverb_wet": 0.1,
+        "reverb_dry": 0.9,
+        "ceiling_db": -1.0
+      }
+    },
+    "duration_seconds": 6.646166666666667,
+    "words_per_minute": 90.27760363116583,
+    "peak_dbfs": -3.168225362805266,
+    "rms_dbfs": -18.904181218020536,
+    "clipped_samples": 0,
+    "band_energy_percent": {
+      "sub_40_90_hz": 25.969458867637435,
+      "bass_40_180_hz": 64.30689633778294,
+      "low_mid_180_500_hz": 19.26307298492833,
+      "presence_1_5_khz": 5.929151809289648
+    },
+    "render_seconds": 1.9820085000010295,
+    "pcm_sha256": "927a30e73a03de10e54e1bcf54bc47cd9efe761165bdbb0939d31beeae23de5e"
+  }
+}
